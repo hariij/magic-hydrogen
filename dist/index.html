@@ -1285,21 +1285,38 @@ document.querySelectorAll('.share-line').forEach(function(b){
 })();
 
 /* ---------- share card ---------- */
-function cardFam(){return isTa()?'"Baloo Thambi 2","Nunito",sans-serif':'"Nunito",sans-serif';}
-/* Tamil glyphs are absent from Nunito, so a Nunito-primary font string makes
-   Safari measure zero-width advances and centring silently breaks. Always name
-   a family that actually contains the script, and shrink to fit the card. */
+function cardFam(){return isTa()?'"Baloo Thambi 2",sans-serif':'"Nunito",sans-serif';}
+function cardWeight(w){return isTa()?(w>800?'800':w):w;}
+/* Safari's canvas measureText() reports ~0 advance for codepoints missing from
+   the PRIMARY family, even though it draws them via fallback. Nunito has no
+   Tamil, so textAlign:'center' silently degenerated to left-at-600. Measure in
+   the DOM instead (fallback resolution is correct there) and place the text by
+   hand. Never rely on canvas centring for mixed-script text. */
+var mEl=null;
+function measureDom(text,weight,size,fam){
+  if(!mEl){
+    mEl=document.createElement('span');
+    mEl.setAttribute('aria-hidden','true');
+    mEl.style.cssText='position:absolute;left:-9999px;top:-9999px;white-space:pre;visibility:hidden;';
+    document.body.appendChild(mEl);
+  }
+  mEl.style.font=weight+' '+size+'px '+fam;
+  mEl.textContent=text;
+  return mEl.getBoundingClientRect().width;
+}
 function fitText(x,text,cy,weight,size,maxW){
-  var fam=cardFam(),s=size;
-  x.font=weight+' '+s+'px '+fam;
-  var w=x.measureText(text).width;
-  while(w>maxW&&s>16){s-=2;x.font=weight+' '+s+'px '+fam;w=x.measureText(text).width;}
-  x.fillText(text,600,cy,maxW);
+  var fam=cardFam(),wt=cardWeight(weight),s=size;
+  var w=measureDom(text,wt,s,fam);
+  while(w>maxW&&s>16){s-=2;w=measureDom(text,wt,s,fam);}
+  x.font=wt+' '+s+'px '+fam;
+  x.textAlign='left';
+  x.fillText(text,600-w/2,cy);
 }
 function withFonts(cb){
   if(!document.fonts||!document.fonts.ready){cb();return;}
-  var want=['900 84px "Baloo Thambi 2"','800 36px "Baloo Thambi 2"','900 84px "Nunito"','800 36px "Nunito"'];
-  var jobs=want.map(function(f){try{return document.fonts.load(f,'அ A');}catch(e){return Promise.resolve();}});
+  var want=[['800 84px "Baloo Thambi 2"','அ'],['800 36px "Baloo Thambi 2"','அ'],
+            ['900 84px "Nunito"','A'],['800 36px "Nunito"','A']];
+  var jobs=want.map(function(f){try{return document.fonts.load(f[0],f[1]);}catch(e){return Promise.resolve();}});
   Promise.all(jobs).catch(function(){}).then(function(){
     return document.fonts.ready.catch(function(){});
   }).then(function(){cb();}, function(){cb();});
@@ -1311,7 +1328,7 @@ function drawCard(){
   x.fillStyle='#FFFBF0';x.fillRect(0,0,1200,1200);
   x.fillStyle='#e2e8f0';for(var gy=40;gy<1200;gy+=60)for(var gx=40;gx<1200;gx+=60){x.beginPath();x.arc(gx,gy,3,0,7);x.fill();}
   x.strokeStyle='#1E293B';x.lineWidth=14;x.strokeRect(50,50,1100,1100);
-  x.textAlign='center';x.textBaseline='alphabetic';
+  x.textBaseline='alphabetic';
   x.fillStyle='#1E293B';
   fitText(x,ta?'இந்தியாவின் மேஜிக்':"India's Magic",220,'900',84,MAXW);
   x.fillStyle='#C77B3A';
@@ -1327,6 +1344,7 @@ function drawCard(){
     fitText(x,full?(ta?'கண்டுபிடிப்பு அட்டவணை நிறைவு!':'Discovery Table Complete!')
                   :(ta?(t+'-ல் '+c+' சேகரிக்கப்பட்டது'):('Collected '+c+' of '+t)),450,'800',44,MAXW);
   }
+  x.textAlign='center';
   x.font='128px sans-serif';x.fillText(full?'🎈':'💧',600,625);
   x.font='60px sans-serif';
   for(var r=0;r<2;r++){
@@ -1336,7 +1354,7 @@ function drawCard(){
       x.fillText(TOKEMO[k],420+i*90,735+r*84);
     }
   }
-  x.globalAlpha=1;
+  x.globalAlpha=1;x.textAlign='left';
   x.fillStyle='#A6FFAF';x.strokeStyle='#1E293B';x.lineWidth=8;
   (function(){var w=240,hh=104,r=52,l=600-w/2,tp=970-hh/2;
     x.beginPath();x.moveTo(l+r,tp);x.lineTo(l+w-r,tp);x.arcTo(l+w,tp,l+w,tp+r,r);
