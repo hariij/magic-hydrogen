@@ -73,7 +73,7 @@ body.lang-ta{letter-spacing:0;}
 .pat-hatch{background-color:#FCFAF3;background-image:repeating-linear-gradient(45deg,rgba(30,41,59,.055) 0 1px,transparent 1px 13px),repeating-linear-gradient(-45deg,rgba(30,41,59,.03) 0 1px,transparent 1px 13px);}
 
 /* ---------- layout ---------- */
-.sec{padding:64px 18px;position:relative;border-bottom:8px solid var(--ink);}
+.sec{padding:64px 18px;position:relative;border-bottom:8px solid var(--ink);scroll-margin-top:10px;}
 .wrap{max-width:760px;margin:0 auto;position:relative;z-index:1;}
 .wrap-lg{max-width:1040px;margin:0 auto;position:relative;z-index:1;}
 .center{text-align:center;}
@@ -87,7 +87,7 @@ body.lang-ta h1{font-size:clamp(1.6rem,5.4vw,3.9rem);}
 h2{font-size:clamp(1.9rem,5vw,2.8rem);}
 h3{font-size:1.25rem;}
 .lead{font-size:clamp(1.05rem,2.4vw,1.35rem);font-weight:700;color:#334155;}
-.eyebrow{display:inline-block;background:var(--ink);color:#fff;font-weight:900;padding:5px 16px;border-radius:999px;border:4px solid var(--yellow);transform:rotate(-2deg);margin-bottom:16px;font-size:.85rem;}
+.eyebrow{display:inline-block;background:var(--ink);color:#fff;font-weight:900;padding:5px 16px;border-radius:1.7em;border:4px solid var(--yellow);transform:rotate(-2deg);margin-bottom:16px;font-size:.85rem;}
 .hl{padding:1px 8px;border-radius:6px;border:2px solid var(--ink);display:inline-block;line-height:1.3;}
 .story{font-size:clamp(1.05rem,2.5vw,1.3rem);font-weight:700;color:#3b475b;line-height:1.7;}
 .story .big{font-size:1.3em;font-weight:900;color:var(--ink);}
@@ -96,13 +96,13 @@ h3{font-size:1.25rem;}
 .card{background:#fff;border:4px solid var(--ink);border-radius:22px;box-shadow:var(--shadow);}
 .card.hov{transition:transform .18s cubic-bezier(.34,1.5,.64,1),box-shadow .18s;}
 .card.hov:hover{transform:translate(-4px,-4px);box-shadow:10px 10px 0 var(--ink);}
-.pill{display:inline-block;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:900;border-radius:999px;padding:6px 16px;background:#fff;}
-.btn{display:inline-block;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:900;border-radius:999px;padding:11px 24px;background:#fff;color:var(--ink);cursor:pointer;font-family:inherit;font-size:1rem;transition:transform .08s,box-shadow .08s;}
+.pill{display:inline-block;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:900;border-radius:1.7em;padding:6px 16px;background:#fff;color:var(--ink);white-space:normal;line-height:1.35;}
+.btn{display:inline-block;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:900;border-radius:1.7em;padding:11px 24px;background:#fff;color:var(--ink);cursor:pointer;font-family:inherit;font-size:1rem;transition:transform .08s,box-shadow .08s;}
 .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink);}
 .btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink);}
 .btn:disabled{opacity:.55;cursor:default;box-shadow:3px 3px 0 var(--ink);transform:none;}
 .b-pink{background:var(--pink);}.b-blue{background:var(--blue);}.b-green{background:var(--green);}
-.b-yellow{background:var(--yellow);}.b-orange{background:var(--orange);}.b-purple{background:var(--purple);color:#fff;}
+.b-yellow{background:var(--yellow);}.b-orange{background:var(--orange);}.b-purple{background:var(--purple);color:var(--ink);}
 .b-white{background:#fff;}
 
 /* ---------- reveal ---------- */
@@ -111,8 +111,9 @@ h3{font-size:1.25rem;}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;} *{animation-duration:.001ms!important;animation-iteration-count:1!important;}}
 
 /* ---------- game ---------- */
-.game{background:#fff;border:4px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink);position:relative;padding:34px 22px 26px;}
-.game-tag{position:absolute;top:-17px;left:22px;}
+.game{background:#fff;border:4px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink);position:relative;padding:34px 22px 26px;margin-top:38px;}
+.game-tag{position:absolute;left:22px;bottom:calc(100% - 17px);max-width:calc(100% - 44px);white-space:normal;text-align:left;line-height:1.25;}
+body.lang-ta .game-tag{font-size:.86rem;}
 .playzone{background:#FBFBF6;border:3px dashed rgba(30,41,59,.32);border-radius:16px;padding:20px;}
 .note{min-height:1.5em;font-weight:900;text-align:center;margin-top:14px;color:#475569;}
 .row{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;}
@@ -171,8 +172,11 @@ body.lang-ta .who::before{content:"அத்தியாயம் " counter(chap
 #chapNav a{position:relative;display:flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:999px;background:var(--yellow);border:3px solid var(--ink);box-shadow:2px 2px 0 var(--ink);text-decoration:none;color:var(--ink);font-size:.6rem;font-weight:900;transition:transform .18s,background .18s;}
 #chapNav a .t{position:absolute;right:calc(100% + 7px);white-space:nowrap;background:var(--ink);color:#fff;font-size:.66rem;font-weight:900;padding:3px 9px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .18s;}
 #chapNav a .t.ta{font-family:var(--tamil);}
-#chapNav a:hover .t,#chapNav a.tapped .t{opacity:1;}
-#chapNav a:hover{transform:scale(1.12);}
+#chapNav a.tapped .t{opacity:1;}
+@media(hover:hover) and (pointer:fine){
+  #chapNav a:hover .t{opacity:1;}
+  #chapNav a:hover{transform:scale(1.12);}
+}
 #chapNav a.active{background:var(--pink);transform:scale(1.2);}
 @media(max-width:640px){#chapNav a{width:21px;height:21px;font-size:.52rem;border-width:2px;}}
 
@@ -231,10 +235,19 @@ body.lang-ta .who::before{content:"அத்தியாயம் " counter(chap
 
 /* rainbow + eco flip cards */
 .flip{perspective:900px;cursor:pointer;}
+#g6grid .flip{height:205px!important;}
+.flip.eco{height:220px!important;}
+body.lang-ta #g6grid .flip{height:250px!important;}
+body.lang-ta .flip.eco{height:250px!important;}
+body.lang-ta .flip .fb b{font-size:.82rem!important;}
+body.lang-ta .flip .fb span{font-size:.72rem!important;}
+body.lang-ta .flip .fb .eco-num{font-size:2.1rem!important;}
+@media(max-width:400px){body.lang-ta #g6grid .flip,body.lang-ta .flip.eco{height:270px!important;}}
 .flip .fin{position:relative;transition:transform .55s;transform-style:preserve-3d;height:100%;}
 .flip.flipped .fin{transform:rotateY(180deg);}
-.flip .ff,.flip .fb{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:18px;padding:12px;text-align:center;}
+.flip .ff,.flip .fb{position:absolute;inset:0;overflow:hidden;-webkit-backface-visibility:hidden;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:18px;padding:12px;text-align:center;}
 .flip .fb{transform:rotateY(180deg);}
+.flip .ff .pill,.flip .fb .pill{max-width:100%;padding:6px 12px;}
 
 .factory{cursor:pointer;transition:transform .18s,background .2s;}
 .factory.done{transform:translateY(-4px);background:var(--green)!important;}
@@ -255,9 +268,13 @@ body.lang-ta .who::before{content:"அத்தியாயம் " counter(chap
 #g9stage.built #g9crane{opacity:0;}
 #g9stage.built #g9puff{opacity:1;}
 /* deliver uses */
-.factory .use{display:none;font-size:.6rem;font-weight:800;line-height:1.2;margin-top:5px;color:#334155;}
+@media(max-width:640px){#g8grid{grid-template-columns:repeat(2,1fr)!important;}}
+.factory{padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;overflow:hidden;}
+.factory .f-ico{font-size:1.9rem;line-height:1.1;}
+.factory .f-name{font-size:.78rem;font-weight:900;}
+.factory .use{display:none;font-size:.6rem;font-weight:800;line-height:1.35;color:#334155;hyphens:auto;overflow-wrap:anywhere;}
 .factory.done .use{display:block;}
-.factory .use.ta{font-family:var(--tamil);}
+body.lang-ta .factory .use{font-size:.56rem;line-height:1.5;}
 #g1mol{transform-box:fill-box;transform-origin:center;}
 .mono-choice{cursor:pointer;}
 .shake{animation:shake .4s;}
@@ -304,18 +321,18 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
     <rect x="22" y="6" width="16" height="8" rx="2" fill="#FFD4A6" stroke="#1E293B" stroke-width="3"/>
   </svg>
   <div class="hudlabel"><span class="L en">Kit</span><span class="L ta">தொகுப்பு</span></div>
-  <div id="kitChap">1</div>
+  <div id="kitChap">⌂</div>
   <span id="kitBadge">0/10</span>
 </div>
 
 <nav id="chapNav" aria-label="Sections">
   <a href="#hero" class="active">⌂<span class="t"><span class="L en">Start</span><span class="L ta">தொடக்கம்</span></span></a>
-  <a href="#g1">1<span class="t"><span class="L en">Split</span><span class="L ta">பிரி</span></span></a>
-  <a href="#g2">2<span class="t"><span class="L en">Race</span><span class="L ta">பந்தயம்</span></span></a>
-  <a href="#g3">3<span class="t"><span class="L en">Loop</span><span class="L ta">சுழற்சி</span></span></a>
+  <a href="#story">1<span class="t"><span class="L en">Split</span><span class="L ta">பிரி</span></span></a>
+  <a href="#g2sec">2<span class="t"><span class="L en">Race</span><span class="L ta">பந்தயம்</span></span></a>
+  <a href="#ch3">3<span class="t"><span class="L en">Loop</span><span class="L ta">சுழற்சி</span></span></a>
   <a href="#monster">4<span class="t"><span class="L en">Monster</span><span class="L ta">அரக்கன்</span></span></a>
-  <a href="#g5">5<span class="t"><span class="L en">Heat</span><span class="L ta">வெப்பம்</span></span></a>
-  <a href="#g6">6<span class="t"><span class="L en">Rainbow</span><span class="L ta">வானவில்</span></span></a>
+  <a href="#ch5">5<span class="t"><span class="L en">Heat</span><span class="L ta">வெப்பம்</span></span></a>
+  <a href="#ch6">6<span class="t"><span class="L en">Rainbow</span><span class="L ta">வானவில்</span></span></a>
   <a href="#g8">7<span class="t"><span class="L en">Deliver</span><span class="L ta">வழங்கு</span></span></a>
   <a href="#econ">8<span class="t"><span class="L en">Money</span><span class="L ta">பணம்</span></span></a>
   <a href="#future">9<span class="t"><span class="L en">Next</span><span class="L ta">அடுத்து</span></span></a>
@@ -454,7 +471,7 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
             <div style="position:absolute;top:50%;right:8px;transform:translateY(-50%);font-size:1.2rem;">🏁</div>
           </div>
         </div>
-        <div class="row" style="margin-top:16px;"><button id="g2btn" class="btn b-pink"><span class="L en">Race! 🏁</span><span class="L ta">பந்தயம்! 🏁</span></button></div>
+        <div class="row" style="margin-top:16px;"><button id="g2btn" class="btn b-pink"><span class="L en">Race! 🏁</span><span class="L ta">பந்தயம் ஆடு! 🏁</span></button></div>
         <p class="note" id="g2note"><span class="L en">Press Race and see who reaches the fuel first.</span><span class="L ta">பந்தயத்தை அழுத்தி, எரிபொருளை முதலில் யார் அடைகிறார் எனப் பாருங்கள்.</span></p>
       </div>
     </div>
@@ -462,7 +479,7 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
 </section>
 
 <!-- ============ STORY 3 + GAME 3 (LOOP) ============ -->
-<section class="sec pat-dots-p" style="border-bottom-color:var(--purple);">
+<section id="ch3" class="sec pat-dots-p" style="border-bottom-color:var(--purple);">
   <div class="wrap">
     <div class="tale reveal">
       <span class="who"><span class="L en">The Magic Loop</span><span class="L ta">மந்திரச் சுழற்சி</span></span>
@@ -545,7 +562,7 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
 </section>
 
 <!-- ============ STORY 5 + GAME 5 (GOLDILOCKS) ============ -->
-<section class="sec pat-graph tint-peach" style="border-bottom-color:var(--orange);">
+<section id="ch5" class="sec pat-graph tint-peach" style="border-bottom-color:var(--orange);">
   <div class="wrap">
     <div class="tale reveal">
       <span class="who"><span class="L en">Just-Right Heat</span><span class="L ta">சரியான வெப்பம்</span></span>
@@ -576,7 +593,7 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
 </section>
 
 <!-- ============ STORY 6 + GAME 6 (RAINBOW) ============ -->
-<section class="sec pat-ruled tint-rose" style="border-bottom-color:var(--pink);">
+<section id="ch6" class="sec pat-ruled tint-rose" style="border-bottom-color:var(--pink);">
   <div class="wrap-lg">
     <div class="tale reveal" style="max-width:760px;margin-left:auto;margin-right:auto;">
       <span class="who"><span class="L en">Which Hydrogen?</span><span class="L ta">எந்த ஹைட்ரஜன்?</span></span>
@@ -595,6 +612,7 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
         <div class="flip" data-rc="pink" style="height:180px;"><div class="fin"><div class="ff card" style="background:#FFA6C9;"><span style="font-size:2.4rem;">⚛️</span><b><span class="L en">Pink</span><span class="L ta">இளஞ்சிவப்பு</span></b><span style="font-size:.72rem;color:#475569;"><span class="L en">tap to flip</span><span class="L ta">புரட்ட தட்டு</span></span></div><div class="fb card" style="background:#f77fab;"><b style="font-size:.86rem;"><span class="L en">Usual pink route: nuclear makes <i>electricity</i> first, then that splits water.</span><span class="L ta">வழக்கமான இளஞ்சிவப்பு வழி: அணுசக்தி முதலில் <i>மின்சாரம்</i> தயாரிக்கும்; பின் அது நீரைப் பிரிக்கும்.</span></b><span class="pill" style="font-size:.65rem;padding:3px 10px;background:#fff;"><span class="L en">✅ clean · runs 24/7</span><span class="L ta">✅ தூய்மை · 24/7 இயங்கும்</span></span></div></div></div>
         <div class="flip" data-rc="magic" style="height:180px;"><div class="fin"><div class="ff card" style="background:#FFF0A6;"><span style="font-size:2.4rem;">🔥</span><b style="text-align:center;line-height:1.1;"><span class="L en">India's Way</span><span class="L ta">இந்திய முறை</span></b><span style="font-size:.72rem;color:#475569;"><span class="L en">tap to flip</span><span class="L ta">புரட்ட தட்டு</span></span></div><div class="fb card" style="background:#FFD4A6;"><b style="font-size:.88rem;"><span class="L en">Nuclear <b style="color:#B45309;">HEAT</b> splits water directly, no electricity step!</span><span class="L ta">அணு <b style="color:#B45309;">வெப்பம்</b> நேரடியாக நீரைப் பிரிக்கும், மின்சாரப் படியே இல்லை!</span></b><span class="pill" style="font-size:.65rem;padding:3px 10px;background:#fff;"><span class="L en">✅ clean · world-first</span><span class="L ta">✅ தூய்மை · உலக முதல்</span></span></div></div></div>
       </div>
+      <div class="row mt2"><button id="g6reset" class="btn b-white" style="display:none;font-size:.85rem;padding:8px 18px;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button></div>
       <p class="note" id="g6note"><span class="L en">Flip all four to compare.</span><span class="L ta">ஒப்பிட நான்கையும் புரட்டுங்கள்.</span></p>
     </div>
   </div>
@@ -614,14 +632,15 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
       <span class="game-tag pill b-blue"><span class="L en">GAME 7 · Deliver It 🚚</span><span class="L ta">விளையாட்டு 7 · வழங்கு 🚚</span></span>
       <h2><span class="L en">Deliver clean hydrogen</span><span class="L ta">தூய ஹைட்ரஜனை வழங்கு</span></h2>
       <p class="lead"><span class="L en">Tap each hard-to-clean industry to deliver.</span><span class="L ta">சுத்தம் செய்ய கடினமான ஒவ்வொரு தொழிலையும் தட்டி வழங்குங்கள்.</span></p>
-      <div id="g8grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center;">
-        <div class="factory card" data-f="steel" style="padding:14px 6px;"><div style="font-size:1.9rem;">🏗️<div class="use"><span class="L en">Hydrogen replaces coking coal to strip oxygen from iron ore. Electricity can't do that chemistry.</span><span class="L ta">இரும்புத் தாதுவிலிருந்து ஆக்சிஜனை நீக்க நிலக்கரிக்குப் பதிலாக ஹைட்ரஜன். மின்சாரம் இந்த வேதிவினையைச் செய்யாது.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Steel</span><span class="L ta">எஃகு</span></div></div>
-        <div class="factory card" data-f="fert" style="padding:14px 6px;"><div style="font-size:1.9rem;">🌱<div class="use"><span class="L en">Hydrogen + nitrogen → ammonia → urea. Every bag of fertiliser starts as hydrogen.</span><span class="L ta">ஹைட்ரஜன் + நைட்ரஜன் → அம்மோனியா → யூரியா. ஒவ்வொரு உரப் பையும் ஹைட்ரஜனில் தொடங்குகிறது.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Fertiliser</span><span class="L ta">உரம்</span></div></div>
-        <div class="factory card" data-f="ref" style="padding:14px 6px;"><div style="font-size:1.9rem;">🛢️<div class="use"><span class="L en">Refineries need hydrogen to strip sulphur out of diesel and petrol.</span><span class="L ta">டீசல், பெட்ரோலிலிருந்து கந்தகத்தை நீக்க சுத்திகரிப்பு நிலையங்களுக்கு ஹைட்ரஜன் தேவை.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Refinery</span><span class="L ta">சுத்திகரிப்பு</span></div></div>
-        <div class="factory card" data-f="ship" style="padding:14px 6px;"><div style="font-size:1.9rem;">🚢<div class="use"><span class="L en">Cargo ships cross oceans for weeks. Batteries are far too heavy; green ammonia carries hydrogen instead.</span><span class="L ta">சரக்குக் கப்பல்கள் வாரக்கணக்கில் பயணிக்கும். பேட்டரி மிகக் கனமானது; பசுமை அம்மோனியா ஹைட்ரஜனைச் சுமக்கிறது.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Ships</span><span class="L ta">கப்பல்</span></div></div>
-        <div class="factory card" data-f="plane" style="padding:14px 6px;"><div style="font-size:1.9rem;">✈️<div class="use"><span class="L en">Jets need dense fuel. Hydrogen-made e-kerosene fits existing engines.</span><span class="L ta">விமானங்களுக்கு அடர்த்தியான எரிபொருள் தேவை. ஹைட்ரஜனில் செய்யப்பட்ட e-கெரோசின் இப்போதைய என்ஜின்களுக்குப் பொருந்தும்.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Planes</span><span class="L ta">விமானம்</span></div></div>
-        <div class="factory card" data-f="truck" style="padding:14px 6px;"><div style="font-size:1.9rem;">🚛<div class="use"><span class="L en">Long-haul trucks refuel in minutes with fuel cells; big batteries steal payload.</span><span class="L ta">நெடுந்தூர லாரிகள் எரிபொருள் கலங்களால் நிமிடங்களில் நிரப்பப்படும்; பெரிய பேட்டரி சரக்கு எடையைத் திருடும்.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Trucks</span><span class="L ta">லாரி</span></div></div>
+      <div id="g8grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center;align-items:start;">
+        <div class="factory card" data-f="steel"><div class="f-ico">🏗️</div><div class="f-name"><span class="L en">Steel</span><span class="L ta">எஃகு</span></div><div class="use"><span class="L en">Hydrogen replaces coking coal to strip oxygen from iron ore. Electricity can't do that chemistry.</span><span class="L ta">இரும்புத் தாதுவிலிருந்து ஆக்சிஜனை நீக்க நிலக்கரிக்குப் பதிலாக ஹைட்ரஜன். மின்சாரம் இந்த வேதிவினையைச் செய்யாது.</span></div></div>
+        <div class="factory card" data-f="fert"><div class="f-ico">🌱</div><div class="f-name"><span class="L en">Fertiliser</span><span class="L ta">உரம்</span></div><div class="use"><span class="L en">Hydrogen + nitrogen → ammonia → urea. Every bag of fertiliser starts as hydrogen.</span><span class="L ta">ஹைட்ரஜன் + நைட்ரஜன் → அம்மோனியா → யூரியா. ஒவ்வொரு உரப் பையும் ஹைட்ரஜனில் தொடங்குகிறது.</span></div></div>
+        <div class="factory card" data-f="ref"><div class="f-ico">🛢️</div><div class="f-name"><span class="L en">Refinery</span><span class="L ta">சுத்திகரிப்பு</span></div><div class="use"><span class="L en">Refineries need hydrogen to strip sulphur out of diesel and petrol.</span><span class="L ta">டீசல், பெட்ரோலிலிருந்து கந்தகத்தை நீக்க சுத்திகரிப்பு நிலையங்களுக்கு ஹைட்ரஜன் தேவை.</span></div></div>
+        <div class="factory card" data-f="ship"><div class="f-ico">🚢</div><div class="f-name"><span class="L en">Ships</span><span class="L ta">கப்பல்</span></div><div class="use"><span class="L en">Cargo ships cross oceans for weeks. Batteries are far too heavy; green ammonia carries hydrogen instead.</span><span class="L ta">சரக்குக் கப்பல்கள் வாரக்கணக்கில் பயணிக்கும். பேட்டரி மிகக் கனமானது; பசுமை அம்மோனியா ஹைட்ரஜனைச் சுமக்கிறது.</span></div></div>
+        <div class="factory card" data-f="plane"><div class="f-ico">✈️</div><div class="f-name"><span class="L en">Planes</span><span class="L ta">விமானம்</span></div><div class="use"><span class="L en">Jets need dense fuel. Hydrogen-made e-kerosene fits existing engines.</span><span class="L ta">விமானங்களுக்கு அடர்த்தியான எரிபொருள் தேவை. ஹைட்ரஜனில் செய்யப்பட்ட e-கெரோசின் இப்போதைய என்ஜின்களுக்குப் பொருந்தும்.</span></div></div>
+        <div class="factory card" data-f="truck"><div class="f-ico">🚛</div><div class="f-name"><span class="L en">Trucks</span><span class="L ta">லாரி</span></div><div class="use"><span class="L en">Long-haul trucks refuel in minutes with fuel cells; big batteries steal payload.</span><span class="L ta">நெடுந்தூர லாரிகள் எரிபொருள் கலங்களால் நிமிடங்களில் நிரப்பப்படும்; பெரிய பேட்டரி சரக்கு எடையைத் திருடும்.</span></div></div>
       </div>
+      <div class="row mt2"><button id="g8reset" class="btn b-white" style="display:none;font-size:.85rem;padding:8px 18px;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button></div>
       <p class="note" id="g8note"><span class="L en">Delivered: 0 of 6.</span><span class="L ta">வழங்கியது: 6-ல் 0.</span></p>
     </div>
   </div>
@@ -644,10 +663,11 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
       <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="90"><div class="fin"><div class="ff card" style="background:var(--blue);"><span style="font-size:2.6rem;">🕒</span><b><span class="L en">Runs 24/7</span><span class="L ta">24/7 இயங்கும்</span></b></div><div class="fb card" style="background:#fff;"><b class="eco-num" style="font-size:2.4rem;color:var(--copper);">90%</b><span style="font-size:.78rem;"><span class="L en">capacity factor for nuclear. Solar manages only ~20%. Industry needs steady, round-the-clock supply.</span><span class="L ta">அணுசக்தியின் திறன் காரணி. சூரியன் ~20% மட்டுமே. தொழிற்சாலைக்கு தொடர்ச்சியான வழங்கல் தேவை.</span></span></div></div></div>
       <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="88"><div class="fin"><div class="ff card" style="background:var(--pink);"><span style="font-size:2.6rem;">🛡️</span><b><span class="L en">Energy Security</span><span class="L ta">எரிசக்திப் பாதுகாப்பு</span></b></div><div class="fb card" style="background:#fff;"><b class="eco-num" style="font-size:2.4rem;color:var(--copper);">88%</b><span style="font-size:.78rem;"><span class="L en">of India's oil is imported. Hydrogen from home-grown uranium &amp; thorium cuts that dependence.</span><span class="L ta">இந்தியாவின் எண்ணெயில் இறக்குமதி. சொந்த யுரேனியம் &amp; தோரியத்தில் ஹைட்ரஜன் இந்தச் சார்பைக் குறைக்கும்.</span></span></div></div></div>
       <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="400"><div class="fin"><div class="ff card" style="background:var(--green);"><span style="font-size:2.6rem;">🗺️</span><b><span class="L en">Tiny Land Footprint</span><span class="L ta">சிறிய நிலப்பரப்பு</span></b></div><div class="fb card" style="background:#fff;"><b style="font-size:2.2rem;color:var(--copper);">1⁄<span class="eco-num">400</span></b><span style="font-size:.78rem;"><span class="L en">Nuclear needs a tiny fraction of the land a solar farm needs for the same power.</span><span class="L ta">அதே சக்திக்கு சூரிய பண்ணைக்குத் தேவையான நிலத்தின் சிறு பகுதியே அணுசக்திக்குப் போதும்.</span></span></div></div></div>
-      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="6"><div class="fin"><div class="ff card" style="background:var(--purple);color:#fff;"><span style="font-size:2.6rem;">🎯</span><b><span class="L en">The 2030 Mission</span><span class="L ta">2030 இலக்கு</span></b></div><div class="fb card" style="background:#fff;"><b style="font-size:2.4rem;color:var(--copper);"><span class="L en eco-num">5</span><span class="L ta eco-num">50</span></b><span style="font-size:.78rem;"><span class="L en">million tonnes of clean hydrogen a year by 2030, India's ₹19,744 cr National Green Hydrogen Mission.</span><span class="L ta">லட்சம் டன் தூய ஹைட்ரஜன், 2030-க்குள் ஆண்டுக்கு. ₹19,744 கோடி தேசிய பசுமை ஹைட்ரஜன் திட்டம்.</span></span></div></div></div>
+      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="6"><div class="fin"><div class="ff card" style="background:var(--purple);color:var(--ink);"><span style="font-size:2.6rem;">🎯</span><b><span class="L en">The 2030 Mission</span><span class="L ta">2030 இலக்கு</span></b></div><div class="fb card" style="background:#fff;"><b style="font-size:2.4rem;color:var(--copper);"><span class="L en eco-num">5</span><span class="L ta eco-num">50</span></b><span style="font-size:.78rem;"><span class="L en">million tonnes of clean hydrogen a year by 2030, India's ₹19,744 cr National Green Hydrogen Mission.</span><span class="L ta">லட்சம் டன் தூய ஹைட்ரஜன், 2030-க்குள் ஆண்டுக்கு. ₹19,744 கோடி தேசிய பசுமை ஹைட்ரஜன் திட்டம்.</span></span></div></div></div>
       <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="4"><div class="fin"><div class="ff card" style="background:var(--orange);"><span style="font-size:2.6rem;">🏭</span><b><span class="L en">Jobs Batteries Can't Do</span><span class="L ta">பேட்டரி செய்யாத வேலைகள்</span></b></div><div class="fb card" style="background:#fff;"><b class="eco-num" style="font-size:2.4rem;color:var(--copper);">4</b><span style="font-size:.78rem;"><span class="L en">giants: steel, fertiliser, refining, shipping. None of them can run on batteries. They need a clean fuel.</span><span class="L ta">பெரும் தொழில்கள்: எஃகு, உரம், சுத்திகரிப்பு, கப்பல். எதுவும் பேட்டரியில் இயங்கா. தூய எரிபொருள் தேவை.</span></span></div></div></div>
 
     </div>
+      <div class="row mt2" style="margin-top:18px;"><button id="ecoReset" class="btn b-white" style="display:none;font-size:.85rem;padding:8px 18px;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button></div>
     </div>
 
     <div class="game reveal" id="g8sec2" style="margin-top:30px;max-width:760px;margin-left:auto;margin-right:auto;">
@@ -665,7 +685,7 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
             <div style="border-top:2px dashed var(--green);margin-top:14px;padding-top:6px;font-size:.78rem;color:#16a34a;">🎯 <span class="L en">Target ₹100</span><span class="L ta">இலக்கு ₹100</span></div>
           </div>
         </div>
-        <div class="row mt2"><button id="g7btn" class="btn b-green"><span class="L en">Innovate ⚙️</span><span class="L ta">புதுமை ⚙️</span></button><button id="g7reset" class="btn b-white" style="display:none;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button></div>
+        <div class="row mt2"><button id="g7btn" class="btn b-green"><span class="L en">Innovate ⚙️</span><span class="L ta">புதுமை செய் ⚙️</span></button><button id="g7reset" class="btn b-white" style="display:none;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button></div>
         <p class="note" id="g7note"><span class="L en">Keep tapping to bring the cost down.</span><span class="L ta">விலையைக் குறைக்கத் தொடர்ந்து தட்டுங்கள்.</span></p>
       </div>
     </div>
@@ -790,7 +810,7 @@ footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration
     <button class="disc-tile" data-tok="rainbow" data-go="g6"><span class="dt-num">6</span><svg class="dt-ico" viewBox="0 0 40 40"><path d="M6 30 a14 14 0 0 1 28 0" fill="none" stroke="#FFA6C9" stroke-width="3"/><path d="M10 30 a10 10 0 0 1 20 0" fill="none" stroke="#FFD4A6" stroke-width="3"/><path d="M14 30 a6 6 0 0 1 12 0" fill="none" stroke="#A6FFAF" stroke-width="3"/></svg><span class="dt-sym">Rb</span><span class="dt-name"><span class="L en">Rainbow</span><span class="L ta">வானவில்</span></span><span class="dt-lock">🔒</span></button>
     <button class="disc-tile" data-tok="deliver" data-go="g8"><span class="dt-num">7</span><svg class="dt-ico" viewBox="0 0 40 40"><rect x="6" y="16" width="16" height="12" rx="1.5" fill="#A6D4FF" stroke="#1E293B" stroke-width="2.5"/><path d="M22 20 h7 l4 4 v4 h-11 Z" fill="#FFD4A6" stroke="#1E293B" stroke-width="2.5"/><circle cx="12" cy="30" r="3" fill="#1E293B"/><circle cx="28" cy="30" r="3" fill="#1E293B"/></svg><span class="dt-sym">Go</span><span class="dt-name"><span class="L en">Delivery</span><span class="L ta">வழங்கல்</span></span><span class="dt-lock">🔒</span></button>
     <button class="disc-tile" data-tok="money" data-go="econ"><span class="dt-num">8</span><svg class="dt-ico" viewBox="0 0 40 40"><rect x="7" y="12" width="18" height="22" rx="3" fill="#FFF0A6" stroke="#1E293B" stroke-width="2.5"/><rect x="15" y="7" width="18" height="22" rx="3" fill="#A6FFAF" stroke="#1E293B" stroke-width="2.5"/></svg><span class="dt-sym">Cd</span><span class="dt-name"><span class="L en">Money Cards</span><span class="L ta">பணம் அட்டை</span></span><span class="dt-lock">🔒</span></button>
-    <button class="disc-tile" data-tok="coin" data-go="econ"><span class="dt-num">9</span><svg class="dt-ico" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="#FFF0A6" stroke="#1E293B" stroke-width="2.5"/><text x="20" y="26" text-anchor="middle" font-size="16" font-weight="900" fill="#C77B3A">₹</text></svg><span class="dt-sym">₹</span><span class="dt-name"><span class="L en">Cost Crash</span><span class="L ta">விலை</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="coin" data-go="g8sec2"><span class="dt-num">9</span><svg class="dt-ico" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="#FFF0A6" stroke="#1E293B" stroke-width="2.5"/><text x="20" y="26" text-anchor="middle" font-size="16" font-weight="900" fill="#C77B3A">₹</text></svg><span class="dt-sym">₹</span><span class="dt-name"><span class="L en">Cost Crash</span><span class="L ta">விலை</span></span><span class="dt-lock">🔒</span></button>
     <button class="disc-tile" data-tok="future" data-go="g9"><span class="dt-num">10</span><svg class="dt-ico" viewBox="0 0 40 40"><path d="M20 5 c6 6 8 12 8 18 a8 8 0 0 1 -16 0 c0 -6 2 -12 8 -18 Z" fill="#D4A6FF" stroke="#1E293B" stroke-width="2.5"/><path d="M14 28 l-3 6 l6 -2 M26 28 l3 6 l-6 -2" fill="#FFD4A6" stroke="#1E293B" stroke-width="2"/></svg><span class="dt-sym">Nx</span><span class="dt-name"><span class="L en">What's Next</span><span class="L ta">அடுத்து</span></span><span class="dt-lock">🔒</span></button>
   </div>
   <div id="pouchDone" style="display:none;margin-top:22px;text-align:center;">
@@ -870,9 +890,11 @@ if(navlinks.length){
       tm=setTimeout(function(){a.classList.remove('tapped');a.blur();},1500);
     });
   });
-  var CHAP={g1:1,g2:2,g3:3,monster:4,g5:5,g6:6,g8:7,econ:8,future:9};
+  var CHAP={hero:'⌂',story:1,g2sec:2,ch3:3,monster:4,ch5:5,ch6:6,g8:7,econ:8,future:9,timeline:'⏳'};
   var kc=$('kitChap');
-  var chio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&kc&&CHAP[e.target.id])kc.textContent=CHAP[e.target.id];});},{rootMargin:'-45% 0px -45% 0px'});
+  var chio=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting&&kc&&CHAP.hasOwnProperty(e.target.id))kc.textContent=CHAP[e.target.id];
+  });},{rootMargin:'-45% 0px -45% 0px'});
   Object.keys(CHAP).forEach(function(k){var t=$(k);if(t)chio.observe(t);});
 }
 
@@ -963,7 +985,10 @@ document.querySelectorAll('.disc-tile').forEach(function(t){
   t.addEventListener('click',function(){
     var go=t.getAttribute('data-go');var el=$(go);
     closePouch();
-    if(el)setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'center'});},260);
+    if(el)setTimeout(function(){
+      var y=el.getBoundingClientRect().top+window.pageYOffset-72;
+      window.scrollTo({top:(y<0?0:y),behavior:'smooth'});
+    },260);
   });
 });
 
@@ -1095,12 +1120,23 @@ $('pouchReset').addEventListener('click',function(){
 
 /* ---------- GAME 6: rainbow ---------- */
 (function(){
-  var grid=$('g6grid'),note=$('g6note'),total=grid.querySelectorAll('.flip').length;
-  grid.querySelectorAll('.flip').forEach(function(c){
+  var grid=$('g6grid'),note=$('g6note'),reset=$('g6reset'),cards=grid.querySelectorAll('.flip'),seen={},n=0,fired=false;
+  function sn(en,ta){note.innerHTML='<span class="L en">'+en+'</span><span class="L ta">'+ta+'</span>';}
+  cards.forEach(function(c,i){
     c.addEventListener('click',function(){
       c.classList.toggle('flipped');
-      if(grid.querySelectorAll('.flip.flipped').length>=total){note.innerHTML='<span class="L en">See it? India\'s way is clean like green, but uses heat, not electricity.</span><span class="L ta">பார்த்தீர்களா? இந்திய முறை பசுமையைப் போலத் தூய்மை, ஆனால் மின்சாரம் அல்ல, வெப்பம்.</span>';collect('rainbow');}
+      if(c.classList.contains('flipped')&&!seen[i]){seen[i]=1;n++;}
+      if(n>=cards.length&&!fired){
+        fired=true;
+        sn('See it? India\'s way is clean like green, but uses heat, not electricity.','பார்த்தீர்களா? இந்திய முறை பசுமையைப் போலத் தூய்மை, ஆனால் மின்சாரம் அல்ல, வெப்பம்.');
+        burst(grid,20);reset.style.display='inline-block';collect('rainbow');
+      }
     });
+  });
+  reset.addEventListener('click',function(){
+    cards.forEach(function(c){c.classList.remove('flipped');});
+    seen={};n=0;fired=false;reset.style.display='none';
+    sn('Flip all four to compare.','ஒப்பிட நான்கையும் புரட்டுங்கள்.');
   });
 })();
 
@@ -1113,13 +1149,27 @@ $('pouchReset').addEventListener('click',function(){
     var pre=m[1],target=+m[2],suf=m[3],t0=performance.now(),dur=850;
     (function step(t){var k=Math.min(1,(t-t0)/dur),v=Math.round(target*(1-Math.pow(1-k,3)));el.textContent=pre+v+suf;if(k<1)requestAnimationFrame(step);else{el.textContent=pre+target+suf;el.dataset.done='1';}})(performance.now());
   }
-  var eg=$('ecoGrid'),ecs=document.querySelectorAll('.flip.eco');
-  ecs.forEach(function(c){
+  var ecs=document.querySelectorAll('.flip.eco'),eg=$('ecoGrid'),ereset=$('ecoReset'),eseen={},en2=0,efired=false;
+  ecs.forEach(function(c,i){
     c.addEventListener('click',function(){
       c.classList.toggle('flipped');
-      if(c.classList.contains('flipped'))c.querySelectorAll('.eco-num').forEach(countUp);
-      if(eg&&eg.querySelectorAll('.flip.eco.flipped').length>=ecs.length)collect('money');
+      if(c.classList.contains('flipped')){
+        c.querySelectorAll('.eco-num').forEach(countUp);
+        if(!eseen[i]){eseen[i]=1;en2++;}
+      }
+      if(en2>=ecs.length&&!efired){
+        efired=true;burst(eg||c,20);
+        if(ereset)ereset.style.display='inline-block';
+        collect('money');
+      }
     });
+  });
+  if(ereset)ereset.addEventListener('click',function(){
+    ecs.forEach(function(c){
+      c.classList.remove('flipped');
+      c.querySelectorAll('.eco-num').forEach(function(n){delete n.dataset.done;});
+    });
+    eseen={};en2=0;efired=false;ereset.style.display='none';
   });
 })();
 
@@ -1140,14 +1190,22 @@ $('pouchReset').addEventListener('click',function(){
 
 /* ---------- GAME 8: deliver ---------- */
 (function(){
-  var grid=$('g8grid'),note=$('g8note'),total=grid.querySelectorAll('.factory').length;
+  var grid=$('g8grid'),note=$('g8note'),reset=$('g8reset'),total=grid.querySelectorAll('.factory').length,fired=false;
   function sn(){var d=grid.querySelectorAll('.factory.done').length;note.innerHTML='<span class="L en">Delivered: '+d+' of '+total+'.</span><span class="L ta">வழங்கியது: '+total+'-ல் '+d+'.</span>';}
   grid.querySelectorAll('.factory').forEach(function(f){
     f.addEventListener('click',function(){
       if(f.classList.contains('done'))return;
-      f.classList.add('done');burst(f,10);sn();
-      if(grid.querySelectorAll('.factory.done').length>=total){note.innerHTML='<span class="L en">All delivered! These hard-to-clean giants are where hydrogen matters most.</span><span class="L ta">அனைத்தும் வழங்கப்பட்டன! இந்தப் பெரும் தொழில்களில்தான் ஹைட்ரஜன் மிக முக்கியம்.</span>';collect('deliver');}
+      f.classList.add('done');sn();
+      if(grid.querySelectorAll('.factory.done').length>=total&&!fired){
+        fired=true;
+        note.innerHTML='<span class="L en">All delivered! These hard-to-clean giants are where hydrogen matters most.</span><span class="L ta">அனைத்தும் வழங்கப்பட்டன! இந்தப் பெரும் தொழில்களில்தான் ஹைட்ரஜன் மிக முக்கியம்.</span>';
+        burst(grid,20);reset.style.display='inline-block';collect('deliver');
+      }
     });
+  });
+  reset.addEventListener('click',function(){
+    grid.querySelectorAll('.factory').forEach(function(f){f.classList.remove('done');});
+    fired=false;reset.style.display='none';sn();
   });
 })();
 
