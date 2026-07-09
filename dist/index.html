@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India's Magic Hydrogen | Fuel From Water & Nuclear Heat, Kalpakkam</title>
+<meta name="description" content="India built the world's first plant that makes clean hydrogen using nuclear HEAT instead of electricity. A fun, gamified, bilingual (English/Tamil) interactive story about the Copper-Chlorine hydrogen facility at the Fast Breeder Test Reactor, Kalpakkam.">
+<meta name="keywords" content="India Nuclear Hydrogen, Kalpakkam, FBTR, Fast Breeder Test Reactor, Copper Chlorine Cycle, Cu-Cl, Thermochemical Hydrogen, BARC, IGCAR, DAE, Green Hydrogen, Pink Hydrogen, Clean Energy, Water Splitting, Interactive Infographic, Tamil Science, National Green Hydrogen Mission, Make in India">
+<meta name="author" content="Hari Pravin">
+<link rel="canonical" href="https://hariprav.in/magic-hydrogen/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hariprav.in/magic-hydrogen/">
+<meta property="og:title" content="India's Magic Hydrogen | Fuel From Water & Nuclear Heat">
+<meta property="og:description" content="Water walks in, clean fuel walks out. India just built the world's first hydrogen plant powered by nuclear HEAT, not electricity. Play the interactive story!">
+<meta property="og:image" content="https://hariprav.in/magic-hydrogen/images/MagicHydrogenOG.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:site_name" content="India's Magic Hydrogen">
+<meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="ta_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="India's Magic Hydrogen | Fuel From Water & Nuclear Heat">
+<meta name="twitter:description" content="India built the world's first hydrogen plant run on nuclear HEAT, not electricity. Play the fun bilingual story to see how water becomes clean fuel!">
+<meta name="twitter:image" content="https://hariprav.in/magic-hydrogen/images/MagicHydrogenOG.jpg">
+<link rel="alternate" hreflang="en" href="https://hariprav.in/magic-hydrogen/">
+<link rel="alternate" hreflang="ta" href="https://hariprav.in/magic-hydrogen/?lang=ta">
+<link rel="alternate" hreflang="x-default" href="https://hariprav.in/magic-hydrogen/">
+<meta name="theme-color" content="#FFFBF0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><path d=%22M50 12 C34 34 24 48 24 64 a26 26 0 0 0 52 0 C76 48 66 34 50 12 Z%22 fill=%22%23A6D4FF%22 stroke=%22%231E293B%22 stroke-width=%225%22/><path d=%22M50 52 q10 8 4 18 q-4 -5 -8 -2 q-2 -9 4 -16 Z%22 fill=%22%23FFD4A6%22 stroke=%22%231E293B%22 stroke-width=%224%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+Thambi+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script data-goatcounter="https://magic-hydrogen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"India's Magic Hydrogen: Fuel From Water and Nuclear Heat","author":{"@type":"Person","name":"Hari Pravin","url":"https://hariprav.in","sameAs":["https://haripravin.medium.com"]},"publisher":{"@type":"Person","name":"Hari Pravin"},"inLanguage":["en","ta"],"about":"World's first hydrogen production facility using nuclear process heat via the Copper-Chlorine thermochemical cycle at the Fast Breeder Test Reactor, IGCAR Kalpakkam.","url":"https://hariprav.in/magic-hydrogen/"}
+</script>
+<style>
+:root{
+  --paper:#FFFBF0; --ink:#1E293B;
+  --pink:#FFA6C9; --blue:#A6D4FF; --green:#A6FFAF; --yellow:#FFF0A6; --purple:#D4A6FF; --orange:#FFD4A6;
+  --copper:#E58A4E; --chlorine:#C6E86B; --teal:#5EC5C0;
+  --line:#1E293B; --tamil:'Baloo Thambi 2','Nunito',sans-serif;
+  --shadow:6px 6px 0 var(--ink);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{counter-reset:chap;margin:0;background:var(--paper);color:var(--ink);font-family:'Nunito',system-ui,sans-serif;font-weight:700;line-height:1.55;overflow-x:hidden;-webkit-tap-highlight-color:transparent;}
+::selection{background:var(--pink);color:var(--ink);}
+img{max-width:100%;}
+
+/* ---------- bilingual ---------- */
+.L{display:none;}
+body.lang-en .L.en{display:revert;}
+body.lang-ta .L.ta{display:revert;}
+.L.ta{font-family:var(--tamil);}
+body.lang-ta{letter-spacing:0;}
+
+/* ---------- section tints (dark ink text stays legible on all) ---------- */
+.tint-mint{background-color:#DDF3E4!important;}
+.tint-sky{background-color:#DEEDFB!important;}
+.tint-peach{background-color:#FFE7CF!important;}
+.tint-rose{background-color:#FBE2EC!important;}
+.tint-butter{background-color:#FFF1C9!important;}
+
+/* ---------- notebook / workbook patterns ---------- */
+.pat-dots{background-color:var(--paper);background-image:radial-gradient(#cbd5e1 2px,transparent 2px);background-size:28px 28px;}
+.pat-dots-p{background-color:#FBF7FF;background-image:radial-gradient(#d8c7f0 2px,transparent 2px);background-size:28px 28px;}
+.pat-ruled{position:relative;background-color:#FEFCF5;background-image:repeating-linear-gradient(#FEFCF5 0 30px,rgba(96,165,214,.30) 30px 32px);}
+.pat-ruled::before{content:"";position:absolute;top:0;bottom:0;left:46px;width:2px;background:rgba(244,114,140,.55);pointer-events:none;}
+@media(max-width:640px){.pat-ruled::before{left:22px;}}
+.pat-graph{background-color:#FCFCF6;background-image:linear-gradient(rgba(120,170,220,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,220,.22) 1px,transparent 1px);background-size:22px 22px;}
+.pat-grid{background-color:#FBFCF6;background-image:linear-gradient(rgba(30,41,59,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,41,59,.05) 1px,transparent 1px),linear-gradient(rgba(30,41,59,.11) 2px,transparent 2px),linear-gradient(90deg,rgba(30,41,59,.11) 2px,transparent 2px);background-size:20px 20px,20px 20px,100px 100px,100px 100px;}
+.pat-hatch{background-color:#FCFAF3;background-image:repeating-linear-gradient(45deg,rgba(30,41,59,.055) 0 1px,transparent 1px 13px),repeating-linear-gradient(-45deg,rgba(30,41,59,.03) 0 1px,transparent 1px 13px);}
+
+/* ---------- layout ---------- */
+.sec{padding:64px 18px;position:relative;border-bottom:8px solid var(--ink);}
+.wrap{max-width:760px;margin:0 auto;position:relative;z-index:1;}
+.wrap-lg{max-width:1040px;margin:0 auto;position:relative;z-index:1;}
+.center{text-align:center;}
+.mt1{margin-top:10px;}.mt2{margin-top:18px;}.mt3{margin-top:28px;}.mt4{margin-top:40px;}
+
+/* ---------- type ---------- */
+h1,h2,h3{line-height:1.12;margin:0 0 14px;font-weight:900;}
+h1{font-size:clamp(2.5rem,7vw,4.4rem);}
+h1 .L.ta{white-space:nowrap;}
+body.lang-ta h1{font-size:clamp(1.6rem,5.4vw,3.9rem);}
+h2{font-size:clamp(1.9rem,5vw,2.8rem);}
+h3{font-size:1.25rem;}
+.lead{font-size:clamp(1.05rem,2.4vw,1.35rem);font-weight:700;color:#334155;}
+.eyebrow{display:inline-block;background:var(--ink);color:#fff;font-weight:900;padding:5px 16px;border-radius:999px;border:4px solid var(--yellow);transform:rotate(-2deg);margin-bottom:16px;font-size:.85rem;}
+.hl{padding:1px 8px;border-radius:6px;border:2px solid var(--ink);display:inline-block;line-height:1.3;}
+.story{font-size:clamp(1.05rem,2.5vw,1.3rem);font-weight:700;color:#3b475b;line-height:1.7;}
+.story .big{font-size:1.3em;font-weight:900;color:var(--ink);}
+
+/* ---------- cards / buttons / pills ---------- */
+.card{background:#fff;border:4px solid var(--ink);border-radius:22px;box-shadow:var(--shadow);}
+.card.hov{transition:transform .18s cubic-bezier(.34,1.5,.64,1),box-shadow .18s;}
+.card.hov:hover{transform:translate(-4px,-4px);box-shadow:10px 10px 0 var(--ink);}
+.pill{display:inline-block;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:900;border-radius:999px;padding:6px 16px;background:#fff;}
+.btn{display:inline-block;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:900;border-radius:999px;padding:11px 24px;background:#fff;color:var(--ink);cursor:pointer;font-family:inherit;font-size:1rem;transition:transform .08s,box-shadow .08s;}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink);}
+.btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink);}
+.btn:disabled{opacity:.55;cursor:default;box-shadow:3px 3px 0 var(--ink);transform:none;}
+.b-pink{background:var(--pink);}.b-blue{background:var(--blue);}.b-green{background:var(--green);}
+.b-yellow{background:var(--yellow);}.b-orange{background:var(--orange);}.b-purple{background:var(--purple);color:#fff;}
+.b-white{background:#fff;}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(36px) scale(.98);transition:opacity .5s ease,transform .5s cubic-bezier(.34,1.5,.64,1);}
+.reveal.active{opacity:1;transform:none;}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;} *{animation-duration:.001ms!important;animation-iteration-count:1!important;}}
+
+/* ---------- game ---------- */
+.game{background:#fff;border:4px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink);position:relative;padding:34px 22px 26px;}
+.game-tag{position:absolute;top:-17px;left:22px;}
+.playzone{background:#FBFBF6;border:3px dashed rgba(30,41,59,.32);border-radius:16px;padding:20px;}
+.note{min-height:1.5em;font-weight:900;text-align:center;margin-top:14px;color:#475569;}
+.row{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;}
+
+/* ---------- story panel ---------- */
+.tale{border-left:6px solid var(--ink);padding:6px 0 6px 18px;margin-bottom:26px;}
+.who{display:inline-block;font-size:.8rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--copper);margin-bottom:6px;counter-increment:chap;}
+.who::before{content:"Chapter " counter(chap) " \00b7 ";}
+body.lang-ta .who::before{content:"அத்தியாயம் " counter(chap) " \00b7 ";font-family:var(--tamil);}
+.sec.dark .who{color:var(--yellow);}
+.sec.dark .tale{border-left-color:var(--yellow);}
+
+/* ---------- dark chapters ---------- */
+.sec.dark{background-color:#1E293B;background-image:repeating-linear-gradient(rgba(255,255,255,.05) 0 30px,rgba(255,255,255,.11) 30px 32px);color:#F1F5F9;}
+.sec.dark h2,.sec.dark h3{color:#fff;}
+.sec.dark .story,.sec.dark .lead{color:#cbd5e1;}
+.sec.dark .story .big{color:var(--yellow);}
+.sec.dark .card .story,.sec.dark .card .lead{color:#3b475b;}
+.sec.dark .card .story .big{color:var(--ink);}
+.sec.dark .game h2,.sec.dark .game h3{color:var(--ink);}
+.sec.dark .game .lead,.sec.dark .game .story{color:#3b475b;}
+.sec.dark .note{color:#475569;}
+.sec.dark .card .share-line{border-color:var(--copper);color:var(--copper);}
+.sec.dark .card .share-line:hover{background:var(--yellow);}
+
+/* ---------- share line ---------- */
+.share-line{display:inline-block;margin-top:14px;background:none;border:2px dashed var(--copper);color:var(--copper);border-radius:999px;padding:6px 16px;font-family:inherit;font-weight:900;font-size:.78rem;cursor:pointer;}
+.share-line:hover{background:var(--yellow);}
+.share-line.ta{font-family:var(--tamil);}
+.sec.dark .share-line{border-color:var(--yellow);color:var(--yellow);}
+#nameBtn{display:block;margin:14px auto 4px;background:none;border:2px dashed var(--copper);color:var(--copper);border-radius:999px;padding:7px 16px;font-family:inherit;font-weight:900;font-size:.8rem;cursor:pointer;}
+
+/* ---------- floating chrome ---------- */
+#langToggle{position:fixed;top:12px;right:12px;z-index:70;display:flex;background:#fff;border:4px solid var(--ink);border-radius:999px;box-shadow:4px 4px 0 var(--ink);padding:3px;}
+#langToggle button{padding:6px 13px;font-weight:900;font-size:.78rem;border:none;border-radius:999px;background:none;color:#94a3b8;cursor:pointer;font-family:inherit;}
+#langToggle button.active{background:var(--pink);color:var(--ink);}
+
+#supportTea{position:fixed;bottom:14px;left:12px;z-index:70;display:flex;flex-direction:column;align-items:center;text-align:center;gap:1px;background:#fff;border:4px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);padding:9px 13px;text-decoration:none;color:var(--ink);width:132px;transition:transform .15s;}
+#supportTea:hover{transform:translateY(-3px);background:#FFF6E6;}
+#supportTea .emoji-large{font-size:1.5rem;line-height:1;}
+#supportTea .line1{font-size:.72rem;font-weight:800;}
+#supportTea .line2{font-size:.72rem;font-weight:900;color:var(--copper);}
+#supportTea .line1.ta,#supportTea .line2.ta{font-family:var(--tamil);}
+@media(max-width:640px){#supportTea{width:112px;padding:7px 9px;}}
+
+#kitHud{position:fixed;bottom:14px;right:12px;z-index:70;background:#fff;border:4px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);padding:7px 9px 5px;cursor:pointer;text-align:center;transition:transform .15s;}
+#kitHud:hover{transform:translateY(-3px);}
+#kitHud .hudlabel{font-size:.55rem;font-weight:900;letter-spacing:.13em;color:var(--copper);margin-top:2px;text-transform:uppercase;}
+#kitHud .hudlabel.ta{font-family:var(--tamil);letter-spacing:0;}
+#kitChap{display:flex;align-items:center;justify-content:center;width:21px;height:21px;margin:3px auto 0;border-radius:999px;background:var(--yellow);border:2px solid var(--ink);font-size:.6rem;font-weight:900;}
+#kitBadge{position:absolute;top:-11px;right:-13px;background:var(--green);border:3px solid var(--ink);border-radius:999px;height:28px;padding:0 8px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.66rem;line-height:1;box-shadow:2px 2px 0 var(--ink);white-space:nowrap;}
+#kitBadge.pop{animation:pop .45s;}
+@keyframes pop{0%{transform:scale(1);}40%{transform:scale(1.45) rotate(-10deg);}100%{transform:scale(1);}}
+
+#chapNav{position:fixed;right:9px;top:50%;transform:translateY(-50%);z-index:65;display:flex;flex-direction:column;gap:5px;align-items:flex-end;}
+#chapNav a{position:relative;display:flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:999px;background:var(--yellow);border:3px solid var(--ink);box-shadow:2px 2px 0 var(--ink);text-decoration:none;color:var(--ink);font-size:.6rem;font-weight:900;transition:transform .18s,background .18s;}
+#chapNav a .t{position:absolute;right:calc(100% + 7px);white-space:nowrap;background:var(--ink);color:#fff;font-size:.66rem;font-weight:900;padding:3px 9px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .18s;}
+#chapNav a .t.ta{font-family:var(--tamil);}
+#chapNav a:hover .t,#chapNav a.tapped .t{opacity:1;}
+#chapNav a:hover{transform:scale(1.12);}
+#chapNav a.active{background:var(--pink);transform:scale(1.2);}
+@media(max-width:640px){#chapNav a{width:21px;height:21px;font-size:.52rem;border-width:2px;}}
+
+/* ---------- pouch / discovery table ---------- */
+#scrim{position:fixed;inset:0;background:rgba(30,41,59,.45);z-index:90;opacity:0;pointer-events:none;transition:opacity .25s;}
+#scrim.show{opacity:1;pointer-events:auto;}
+#pouch{position:fixed;top:0;right:0;height:100%;width:min(430px,92vw);background:var(--paper);border-left:5px solid var(--ink);z-index:95;transform:translateX(106%);transition:transform .3s cubic-bezier(.34,1.35,.64,1);overflow-y:auto;padding:26px 20px 44px;background-image:radial-gradient(#e2d9c4 1.5px,transparent 1.5px);background-size:22px 22px;}
+#pouch.open{transform:none;}
+#pouchClose{position:absolute;top:12px;right:14px;font-size:1.9rem;line-height:1;background:none;border:none;cursor:pointer;font-weight:900;color:var(--ink);}
+#pouch h4{font-size:1.5rem;margin:0 0 4px;}
+#progWrap{height:16px;background:#fff;border:3px solid var(--ink);border-radius:999px;overflow:hidden;margin:14px 0 8px;}
+#progFill{height:100%;width:0;background:repeating-linear-gradient(45deg,var(--blue) 0 10px,#7fc0ff 10px 20px);transition:width .5s cubic-bezier(.34,1.5,.64,1);}
+#progTxt{font-size:.82rem;font-weight:800;color:#64748b;margin-bottom:16px;}
+.disc-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;}
+.disc-grid .disc-tile{flex:0 0 auto;width:calc(33.333% - 6px);}
+.disc-tile{position:relative;aspect-ratio:1;max-width:112px;background:#fff;border:3px solid var(--ink);border-radius:12px;box-shadow:3px 3px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;font-family:inherit;padding:4px 2px 5px;opacity:.45;filter:grayscale(.9);transition:transform .15s,opacity .3s,filter .3s;overflow:hidden;}
+.disc-tile:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink);}
+.disc-tile.got{opacity:1;filter:none;}
+.disc-tile.got.just{animation:tokpop .55s cubic-bezier(.34,1.7,.64,1);}
+@keyframes tokpop{0%{transform:scale(.4) rotate(-14deg);}100%{transform:scale(1);}}
+.disc-tile .dt-num{position:absolute;top:3px;left:5px;font-size:.6rem;font-weight:900;color:#94a3b8;}
+.disc-tile .dt-ico{width:32px;height:32px;}
+.disc-tile .dt-sym{font-size:.82rem;font-weight:900;line-height:1;}
+.disc-tile .dt-name{font-size:.56rem;font-weight:800;line-height:1.05;text-align:center;}
+.disc-tile .dt-name.ta{font-family:var(--tamil);}
+.disc-tile .dt-lock{position:absolute;bottom:3px;right:4px;font-size:.6rem;}
+.disc-tile.got .dt-lock{display:none;}
+
+/* ---------- modals ---------- */
+.overlay{position:fixed;inset:0;z-index:100;background:rgba(30,41,59,.55);display:none;align-items:center;justify-content:center;padding:18px;}
+.overlay.show{display:flex;}
+.modal{background:var(--paper);border:5px solid var(--ink);border-radius:26px;box-shadow:10px 10px 0 var(--ink);max-width:440px;width:100%;padding:30px 24px;text-align:center;position:relative;}
+.modal .x{position:absolute;top:9px;right:15px;font-size:1.6rem;background:none;border:none;cursor:pointer;font-weight:900;color:var(--ink);}
+
+/* ---------- toast / confetti / balloons ---------- */
+#toast{position:fixed;bottom:92px;left:50%;transform:translateX(-50%) translateY(18px);background:var(--ink);color:var(--yellow);font-weight:900;padding:10px 20px;border-radius:999px;z-index:110;opacity:0;pointer-events:none;transition:.3s;font-size:.9rem;}
+#toast.show{opacity:1;transform:translateX(-50%);}
+#toast.ta{font-family:var(--tamil);}
+#confettiLayer,#balloonLayer{position:fixed;inset:0;pointer-events:none;overflow:hidden;}
+#confettiLayer{z-index:120;}#balloonLayer{z-index:115;}
+.cbit{position:fixed;width:12px;height:12px;}
+.balloon.sm{width:26px;height:33px;}
+.balloon{position:fixed;bottom:-150px;width:44px;height:55px;border-radius:50% 50% 48% 48%/44% 44% 56% 56%;box-shadow:inset -7px -6px 0 rgba(0,0,0,.07);animation:balloonRise linear forwards;}
+.balloon::after{content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:inherit;}
+.balloon::before{content:"";position:absolute;top:100%;left:50%;width:1.5px;height:60px;background:rgba(30,41,59,.35);transform:translateX(-50%);}
+@keyframes balloonRise{0%{transform:translateY(0) rotate(-4deg);}50%{transform:translateY(-55vh) translateX(var(--sway,20px)) rotate(4deg);}100%{transform:translateY(-125vh) translateX(0) rotate(-4deg);opacity:0;}}
+
+/* ---------- misc widget bits ---------- */
+.bubble-up{animation:bubbleUp 1.6s ease-in forwards;}
+@keyframes bubbleUp{0%{transform:translateY(0) scale(.6);opacity:0;}20%{opacity:1;}100%{transform:translateY(-90px) scale(1);opacity:0;}}
+.floaty{animation:floaty 3s ease-in-out infinite;}
+@keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+.floaty2{animation:floaty 3.6s ease-in-out infinite .6s;}
+.wig{animation:wig 2.4s ease-in-out infinite;}
+@keyframes wig{0%,100%{transform:rotate(-4deg);}50%{transform:rotate(4deg);}}
+
+/* rainbow + eco flip cards */
+.flip{perspective:900px;cursor:pointer;}
+.flip .fin{position:relative;transition:transform .55s;transform-style:preserve-3d;height:100%;}
+.flip.flipped .fin{transform:rotateY(180deg);}
+.flip .ff,.flip .fb{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:18px;padding:12px;text-align:center;}
+.flip .fb{transform:rotateY(180deg);}
+
+.factory{cursor:pointer;transition:transform .18s,background .2s;}
+.factory.done{transform:translateY(-4px);background:var(--green)!important;}
+.loop-station{cursor:pointer;transition:transform .15s;transform-box:fill-box;transform-origin:center;}
+.loop-station.next>circle{stroke-dasharray:5 4;animation:tapme 1.4s ease-in-out infinite;}
+@keyframes tapme{0%,100%{stroke-width:4;}50%{stroke-width:7;}}
+.caption{display:inline-block;font-size:.8rem;font-weight:800;color:#64748b;padding:2px 8px;}
+.caption b{color:var(--ink);}
+/* g9 build */
+#g9stage{position:relative;width:200px;height:120px;margin:0 auto;}
+#g9base{position:absolute;bottom:0;left:0;right:0;height:8px;background:var(--ink);border-radius:4px;}
+#g9tower{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:74px;height:0;background:linear-gradient(#cbd5e1,#94a3b8);border:3px solid var(--ink);border-radius:8px 8px 0 0;transition:height 1.1s cubic-bezier(.34,1.2,.64,1);}
+#g9dome{position:absolute;bottom:8px;left:50%;transform:translateX(-50%) scale(0);width:96px;height:48px;background:var(--purple);border:3px solid var(--ink);border-radius:96px 96px 0 0;transition:transform .5s cubic-bezier(.34,1.6,.64,1) 1.05s,bottom 1.1s cubic-bezier(.34,1.2,.64,1);transform-origin:bottom center;}
+#g9crane{position:absolute;top:0;left:6px;font-size:1.6rem;transition:opacity .4s;}
+#g9puff{position:absolute;top:-6px;left:50%;transform:translateX(-50%);font-size:1.4rem;opacity:0;transition:opacity .4s 1.5s;}
+#g9stage.built #g9tower{height:62px;}
+#g9stage.built #g9dome{bottom:66px;transform:translateX(-50%) scale(1);}
+#g9stage.built #g9crane{opacity:0;}
+#g9stage.built #g9puff{opacity:1;}
+/* deliver uses */
+.factory .use{display:none;font-size:.6rem;font-weight:800;line-height:1.2;margin-top:5px;color:#334155;}
+.factory.done .use{display:block;}
+.factory .use.ta{font-family:var(--tamil);}
+#g1mol{transform-box:fill-box;transform-origin:center;}
+.mono-choice{cursor:pointer;}
+.shake{animation:shake .4s;}
+@keyframes shake{0%,100%{transform:translateX(0);}25%{transform:translateX(-7px);}75%{transform:translateX(7px);}}
+
+/* tea + share menus */
+.hpsheet{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:105;background:rgba(30,41,59,.55);padding:1rem;}
+.hpsheet.show{display:flex;}
+.hpsheet .inner{background:var(--paper);border:5px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--ink);max-width:340px;width:100%;text-align:center;position:relative;padding:26px 20px;max-height:92vh;overflow-y:auto;}
+.hpsheet h5{font-size:1.15rem;margin:0 0 .6rem;color:var(--copper);}
+.hpsheet .x{position:absolute;top:6px;right:14px;font-size:1.6rem;background:none;border:none;cursor:pointer;font-weight:900;color:var(--ink);}
+.hpsheet .qr{width:210px;max-width:80%;border-radius:10px;display:block;margin:0 auto .7rem;border:4px solid #fff;box-shadow:3px 3px 0 var(--ink);}
+.hpsheet .upiid{font-family:monospace;font-size:.95rem;background:rgba(30,41,59,.08);padding:5px 12px;border-radius:8px;display:inline-block;margin-bottom:.6rem;}
+.hpsheet.ta,.hpsheet.ta .inner{font-family:var(--tamil);}
+.hpsheet .tip{font-size:.76rem;font-weight:700;opacity:.8;line-height:1.6;margin:.6rem 0;}
+.hpsheet .btn{display:block;width:100%;margin:.45rem 0;}
+
+/* footer */
+footer{background:var(--ink);color:#fff;padding:60px 18px;position:relative;overflow:hidden;}
+footer a.name{color:var(--pink);font-weight:900;font-size:1.6rem;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:4px;}
+.stamp{font-weight:900;padding:8px 14px;border:2px dashed #fff;color:var(--ink);}
+.soc{width:34px;height:34px;fill:#fff;transition:transform .15s;}
+.soc:hover{transform:scale(1.2);}
+</style>
+</head>
+<body class="lang-en">
+
+<a href="https://www.chai4.me/hari" target="_blank" rel="noopener" id="supportTea" title="Support Hari with a tea">
+  <span class="emoji-large">☕</span>
+  <span class="line1"><span class="L en">Enjoying? Support</span><span class="L ta">பிடித்ததா?</span></span>
+  <span class="line2"><span class="L en">with a tea</span><span class="L ta">ஒரு தேநீர் வாங்குங்கள்</span></span>
+</a>
+
+<div id="langToggle" role="group" aria-label="Language">
+  <button id="btnEn" class="active" type="button">ENG</button>
+  <button id="btnTa" type="button">தமிழ்</button>
+</div>
+
+<div id="kitHud" role="button" tabindex="0" aria-label="Open your discovery table">
+  <svg viewBox="0 0 60 82" width="40" height="55" aria-hidden="true">
+    <clipPath id="flaskClip"><path d="M25 12 h10 v20 l15 32 a7 7 0 0 1 -6 10 h-28 a7 7 0 0 1 -6 -10 l15 -32 z"/></clipPath>
+    <rect id="kitFill" x="4" y="74" width="52" height="0" fill="#A6D4FF" clip-path="url(#flaskClip)"/>
+    <path d="M25 12 h10 v20 l15 32 a7 7 0 0 1 -6 10 h-28 a7 7 0 0 1 -6 -10 l15 -32 z" fill="none" stroke="#1E293B" stroke-width="4"/>
+    <rect x="22" y="6" width="16" height="8" rx="2" fill="#FFD4A6" stroke="#1E293B" stroke-width="3"/>
+  </svg>
+  <div class="hudlabel"><span class="L en">Kit</span><span class="L ta">தொகுப்பு</span></div>
+  <div id="kitChap">1</div>
+  <span id="kitBadge">0/10</span>
+</div>
+
+<nav id="chapNav" aria-label="Sections">
+  <a href="#hero" class="active">⌂<span class="t"><span class="L en">Start</span><span class="L ta">தொடக்கம்</span></span></a>
+  <a href="#g1">1<span class="t"><span class="L en">Split</span><span class="L ta">பிரி</span></span></a>
+  <a href="#g2">2<span class="t"><span class="L en">Race</span><span class="L ta">பந்தயம்</span></span></a>
+  <a href="#g3">3<span class="t"><span class="L en">Loop</span><span class="L ta">சுழற்சி</span></span></a>
+  <a href="#monster">4<span class="t"><span class="L en">Monster</span><span class="L ta">அரக்கன்</span></span></a>
+  <a href="#g5">5<span class="t"><span class="L en">Heat</span><span class="L ta">வெப்பம்</span></span></a>
+  <a href="#g6">6<span class="t"><span class="L en">Rainbow</span><span class="L ta">வானவில்</span></span></a>
+  <a href="#g8">7<span class="t"><span class="L en">Deliver</span><span class="L ta">வழங்கு</span></span></a>
+  <a href="#econ">8<span class="t"><span class="L en">Money</span><span class="L ta">பணம்</span></span></a>
+  <a href="#future">9<span class="t"><span class="L en">Next</span><span class="L ta">அடுத்து</span></span></a>
+  <a href="#timeline">⏳<span class="t"><span class="L en">Timeline</span><span class="L ta">காலவரிசை</span></span></a>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header id="hero" class="sec pat-dots" style="min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;border-bottom-color:var(--blue);text-align:center;padding-top:70px;">
+  <div style="position:absolute;inset:0;pointer-events:none;overflow:hidden;">
+    <svg class="floaty" style="position:absolute;top:12%;left:7%;width:52px;height:52px;opacity:.7" viewBox="0 0 60 60"><circle cx="30" cy="30" r="10" fill="#A6D4FF" stroke="#1E293B" stroke-width="3"/><text x="30" y="35" text-anchor="middle" font-size="11" font-weight="900" fill="#1E293B">H</text></svg>
+    <svg class="floaty2" style="position:absolute;bottom:15%;left:6%;width:46px;height:46px;opacity:.65" viewBox="0 0 60 60"><circle cx="30" cy="30" r="10" fill="#FFA6C9" stroke="#1E293B" stroke-width="3"/><text x="30" y="35" text-anchor="middle" font-size="11" font-weight="900" fill="#1E293B">O</text></svg>
+    <svg class="floaty" style="position:absolute;top:16%;right:8%;width:58px;height:58px;opacity:.7" viewBox="0 0 60 60"><circle cx="30" cy="30" r="10" fill="#A6FFAF" stroke="#1E293B" stroke-width="3"/><text x="30" y="35" text-anchor="middle" font-size="10" font-weight="900" fill="#1E293B">H₂</text></svg>
+    <svg class="floaty2" style="position:absolute;bottom:13%;right:11%;width:46px;height:46px;opacity:.65" viewBox="0 0 60 60"><path d="M30 6 C20 22 14 30 14 40 a16 16 0 0 0 32 0 C46 30 40 22 30 6 Z" fill="#A6D4FF" stroke="#1E293B" stroke-width="3"/></svg>
+  </div>
+
+  <div class="wrap">
+    <div class="row" style="margin-bottom:22px;">
+      <span class="pill b-pink" style="font-size:.85rem;"><span class="L en">🌍 World's First</span><span class="L ta">🌍 உலகின் முதல்</span></span>
+      <span class="pill b-blue" style="font-size:.85rem;"><span class="L en">🔥 Heat, not Electricity</span><span class="L ta">🔥 வெப்பம், மின்சாரம் அல்ல</span></span>
+      <span class="pill b-green" style="font-size:.85rem;"><span class="L en">🇮🇳 Made in India</span><span class="L ta">🇮🇳 மேக் இன் இந்தியா</span></span>
+    </div>
+    <div class="pill b-white" style="transform:rotate(-2deg);margin-bottom:22px;"><span class="L en">📍 KALPAKKAM, TN • 26 JUNE 2026</span><span class="L ta">📍 கல்பாக்கம், TN • 26 ஜூன் 2026</span></div>
+    <h1>
+      <span class="L en">India's Magic</span><span class="L ta">இந்தியாவின் மேஜிக்</span><br>
+      <span style="position:relative;display:inline-block;margin-top:6px;">
+        <span style="position:absolute;inset:-4px -10px;background:var(--yellow);transform:rotate(-1.5deg);border:4px solid var(--ink);border-radius:14px;z-index:-1;"></span>
+        <span class="L en">Hydrogen!</span><span class="L ta">ஹைட்ரஜன்!</span>
+      </span>
+    </h1>
+    <p class="lead mt2" style="max-width:640px;margin-left:auto;margin-right:auto;">
+      <span class="L en">Water walks in. Clean fuel walks out. India just built the world's first plant that makes hydrogen using pure <span class="hl" style="background:var(--orange);">nuclear heat</span>, no electricity, no smoke.</span>
+      <span class="L ta">தண்ணீர் உள்ளே செல்கிறது. தூய்மையான எரிபொருள் வெளியே வருகிறது. வெறும் <span class="hl" style="background:var(--orange);">அணு வெப்பத்தை</span> மட்டும் பயன்படுத்தி ஹைட்ரஜன் தயாரிக்கும் உலகின் முதல் ஆலையை இந்தியா உருவாக்கியுள்ளது, மின்சாரம் இல்லை, புகை இல்லை.</span>
+    </p>
+  </div>
+
+  <div class="wrap" style="width:300px;height:250px;margin-top:20px;">
+    <svg viewBox="0 0 280 240" style="width:100%;height:100%;overflow:visible;">
+      <g class="floaty"><circle cx="70" cy="52" r="17" fill="#A6FFAF" stroke="#1E293B" stroke-width="4"/><text x="70" y="57" text-anchor="middle" font-size="12" font-weight="900" fill="#1E293B">H₂</text></g>
+      <g class="floaty2"><circle cx="205" cy="46" r="15" fill="#FFA6C9" stroke="#1E293B" stroke-width="4"/><text x="205" y="51" text-anchor="middle" font-size="11" font-weight="900" fill="#1E293B">O₂</text></g>
+      <g class="floaty">
+        <path d="M140 40 C108 88 88 118 88 152 a52 52 0 0 0 104 0 C192 118 172 88 140 40 Z" fill="#A6D4FF" stroke="#1E293B" stroke-width="6"/>
+        <circle cx="123" cy="150" r="7" fill="#1E293B"/><circle cx="157" cy="150" r="7" fill="#1E293B"/>
+        <path d="M128 168 Q140 180 152 168" fill="none" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+        <ellipse cx="112" cy="158" rx="7" ry="4" fill="#FFA6C9" opacity=".8"/><ellipse cx="168" cy="158" rx="7" ry="4" fill="#FFA6C9" opacity=".8"/>
+      </g>
+      <g>
+        <rect x="170" y="170" width="72" height="46" rx="10" fill="#FFD4A6" stroke="#1E293B" stroke-width="5"/>
+        <path d="M182 170 q24 -12 48 0" fill="none" stroke="#1E293B" stroke-width="4"/>
+        <path d="M196 160 q4 -8 -2 -14 M209 160 q4 -8 -2 -14 M222 160 q4 -8 -2 -14" fill="none" stroke="#C77B3A" stroke-width="4" stroke-linecap="round" class="wig"/>
+        <text class="L en" x="206" y="199" text-anchor="middle" font-size="10" font-weight="900" fill="#1E293B">HEAT</text>
+        <text class="L ta" x="206" y="199" text-anchor="middle" font-size="9" font-weight="900" fill="#1E293B">வெப்பம்</text>
+      </g>
+    </svg>
+  </div>
+  <a href="#story" class="btn b-pink mt2" style="font-size:1.05rem;"><span class="L en">▾ Start the story</span><span class="L ta">▾ கதையைத் தொடங்கு</span></a>
+</header>
+
+<!-- ============ KURAL ============ -->
+<section class="sec pat-ruled" style="border-bottom-color:var(--orange);">
+  <div class="wrap center reveal">
+    <span class="eyebrow" style="border-color:var(--pink);"><span class="L en">A 2000-YEAR-OLD CLUE 📜</span><span class="L ta">2000 ஆண்டு பழமையான குறிப்பு 📜</span></span>
+    <div class="card" style="padding:34px 24px;">
+      <p lang="ta" style="font-family:var(--tamil);font-weight:800;line-height:1.55;margin:0;font-size:clamp(.6rem,2.4vw,1.45rem);"><span style="display:block;white-space:nowrap;">நீர்இன்று அமையாது உலகெனின் யார்யார்க்கும்</span><span style="display:block;white-space:nowrap;">வான்இன்று அமையாது ஒழுக்கு.</span></p>
+      <p style="font-size:.85rem;font-weight:900;color:#94a3b8;margin:10px 0 0;"><span class="L en">Thirukkural 20 · Chapter 2: The Excellence of Rain</span><span class="L ta">திருக்குறள் 20 · அதிகாரம் 2: வான்சிறப்பு</span></p>
+      <p class="story mt3" style="margin-bottom:0;">
+        <span class="L en">"Without water, the world cannot go on, for anyone." Valluvar meant water as <span class="big">life</span>. Gold, oil, gadgets: we can live without them. Not water. Now, at Kalpakkam, that very same water becomes something new: clean <span class="big">fuel</span>.</span>
+        <span class="L ta">"நீர் இல்லாமல் உலக வாழ்க்கை எவருக்கும் நடைபெறாது." வள்ளுவர் நீரை <span class="big">உயிராகக்</span> கண்டார். தங்கம், எண்ணெய், கருவிகள் இல்லாமல் வாழலாம்; நீர் இல்லாமல் வாழ முடியாது. இப்போது கல்பாக்கத்தில், அதே நீர் புதிதாக ஒன்றாக மாறுகிறது: தூய்மையான <span class="big">எரிபொருள்</span>.</span>
+      </p>
+      <button class="share-line" data-share="kural"><span class="L en">↗ share this</span><span class="L ta">↗ இதைப் பகிர</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY 1 + GAME 1 ============ -->
+<section id="story" class="sec pat-graph tint-mint" style="border-bottom-color:var(--blue);">
+  <div class="wrap">
+    <div class="tale reveal">
+      <span class="who"><span class="L en">The Trick</span><span class="L ta">தந்திரம்</span></span>
+      <p class="story" style="margin:0;">
+        <span class="L en">Our whole story begins with a single drop of water. It looks so ordinary. But hidden inside it is a tiny treasure the whole world is chasing: <span class="big">hydrogen</span>, a fuel that burns with zero smoke. The catch? Getting it out isn't easy. Let's try the oldest trick in the book: heat.</span>
+        <span class="L ta">நமது கதை ஒரு துளி நீரிலிருந்து தொடங்குகிறது. அது மிகச் சாதாரணமாகத் தெரிகிறது. ஆனால் அதற்குள் உலகமே தேடும் ஒரு சிறு புதையல் மறைந்துள்ளது: <span class="big">ஹைட்ரஜன்</span>, புகையே இல்லாமல் எரியும் எரிபொருள். சிக்கல்? அதை வெளியே எடுப்பது எளிதல்ல. பழமையான தந்திரத்தை முயல்வோம்: வெப்பம்.</span>
+      </p>
+    </div>
+    <div class="game reveal" id="g1">
+      <span class="game-tag pill b-blue"><span class="L en">GAME 1 · Split the Drop 🪄</span><span class="L ta">விளையாட்டு 1 · துளியைப் பிரி 🪄</span></span>
+      <h2><span class="L en">Split one drop of water</span><span class="L ta">ஒரு துளி நீரைப் பிரி</span></h2>
+      <p class="lead"><span class="L en">A water drop is two <b>hydrogen</b> atoms holding hands with one <b>oxygen</b> (H₂O). Add enough heat, and they let go.</span><span class="L ta">ஒரு நீர்த்துளி என்பது இரண்டு <b>ஹைட்ரஜன்</b> அணுக்கள் ஒரு <b>ஆக்சிஜனை</b>க் கைபிடித்திருப்பது (H₂O). போதிய வெப்பம் கொடுத்தால், அவை விடுவிக்கும்.</span></p>
+      <div class="playzone" style="display:flex;flex-direction:column;align-items:center;">
+        <svg id="g1svg" viewBox="0 0 260 180" style="width:260px;height:170px;overflow:visible;">
+          <rect x="20" y="162" width="220" height="12" rx="6" fill="#eee" stroke="#1E293B" stroke-width="3"/>
+          <rect id="g1heat" x="20" y="162" width="0" height="12" rx="6" fill="#FFD4A6"/>
+          <g id="g1mol">
+            <circle cx="130" cy="80" r="30" fill="#FFA6C9" stroke="#1E293B" stroke-width="5"/><text x="130" y="86" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">O</text>
+            <circle cx="90" cy="110" r="20" fill="#A6D4FF" stroke="#1E293B" stroke-width="5"/><text x="90" y="116" text-anchor="middle" font-size="12" font-weight="900" fill="#1E293B">H</text>
+            <circle cx="170" cy="110" r="20" fill="#A6D4FF" stroke="#1E293B" stroke-width="5"/><text x="170" y="116" text-anchor="middle" font-size="12" font-weight="900" fill="#1E293B">H</text>
+          </g>
+          <g id="g1out" style="opacity:0;"></g>
+        </svg>
+        <div class="row" style="margin-top:12px;">
+          <button id="g1btn" class="btn b-orange"><span class="L en">Add Heat 🔥</span><span class="L ta">வெப்பம் சேர் 🔥</span></button>
+          <button id="g1reset" class="btn b-white" style="display:none;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button>
+        </div>
+        <p class="note" id="g1note"><span class="L en">Tap "Add Heat" a few times…</span><span class="L ta">"வெப்பம் சேர்" சிலமுறை அழுத்துங்கள்…</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY 2 + GAME 2 ============ -->
+<section id="g2sec" class="sec pat-grid tint-sky" style="border-bottom-color:var(--green);">
+  <div class="wrap">
+    <div class="tale reveal">
+      <span class="who"><span class="L en">The Shortcut</span><span class="L ta">குறுக்குவழி</span></span>
+      <p class="story" style="margin:0;">
+        <span class="L en">Splitting water needs energy. The popular "green" way makes <span class="big">electricity</span> first (from sun or wind), then uses that electricity to split water. But every time you change one kind of energy into another, some leaks away. India asked a cheeky question: what if heat could split water <span class="big">directly</span>, and skip the electricity step altogether?</span>
+        <span class="L ta">நீரைப் பிரிக்க ஆற்றல் தேவை. பிரபலமான "பசுமை" முறை முதலில் <span class="big">மின்சாரத்தை</span> (சூரியன் அல்லது காற்றில்) உருவாக்கி, பின்னர் அந்த மின்சாரத்தால் நீரைப் பிரிக்கிறது. ஆனால் ஒரு ஆற்றலை மற்றொன்றாக மாற்றும் ஒவ்வொரு முறையும் கொஞ்சம் கசிந்துவிடும். இந்தியா ஒரு குறும்புக் கேள்வி கேட்டது: வெப்பமே <span class="big">நேரடியாக</span> நீரைப் பிரித்து, மின்சாரப் படியையே தவிர்த்தால் என்ன?</span>
+      </p>
+    </div>
+    <div class="game reveal" id="g2">
+      <span class="game-tag pill b-green"><span class="L en">GAME 2 · The Race 🏁</span><span class="L ta">விளையாட்டு 2 · பந்தயம் 🏁</span></span>
+      <h2><span class="L en">Why heat beats electricity</span><span class="L ta">ஏன் வெப்பம் மின்சாரத்தை வெல்கிறது</span></h2>
+      <p class="lead"><span class="L en">Race the two ways of making hydrogen. Watch the extra step slow the old way down.</span><span class="L ta">ஹைட்ரஜன் தயாரிக்கும் இரு வழிகளையும் பந்தயம் விடுங்கள். கூடுதல் படி பழைய வழியை மெதுவாக்குவதைப் பாருங்கள்.</span></p>
+      <div class="playzone">
+        <div style="margin-bottom:14px;">
+          <div style="font-weight:900;font-size:.82rem;color:#64748b;margin-bottom:4px;"><span class="L en">OLD WAY: heat → electricity → split</span><span class="L ta">பழைய முறை: வெப்பம் → மின்சாரம் → பிரித்தல்</span></div>
+          <div style="position:relative;height:46px;background:#fff;border:3px solid var(--ink);border-radius:999px;overflow:hidden;">
+            <div style="position:absolute;top:50%;left:42%;transform:translateY(-50%);font-size:1.1rem;" title="convert">🔌</div>
+            <div id="g2old" style="position:absolute;top:50%;transform:translateY(-50%) scaleX(-1);left:2%;font-size:1.5rem;transition:left .1s linear;">🚗</div>
+            <div style="position:absolute;top:50%;right:8px;transform:translateY(-50%);font-size:1.2rem;">🏁</div>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:900;font-size:.82rem;color:var(--ink);margin-bottom:4px;"><span class="L en">NEW WAY: heat → split (direct!)</span><span class="L ta">புதிய முறை: வெப்பம் → பிரித்தல் (நேரடி!)</span></div>
+          <div style="position:relative;height:46px;background:#e9fbe9;border:3px solid var(--ink);border-radius:999px;overflow:hidden;">
+            <div id="g2new" style="position:absolute;top:50%;transform:translateY(-50%) scaleX(-1);left:2%;font-size:1.5rem;transition:left .1s linear;">🏎️</div>
+            <div style="position:absolute;top:50%;right:8px;transform:translateY(-50%);font-size:1.2rem;">🏁</div>
+          </div>
+        </div>
+        <div class="row" style="margin-top:16px;"><button id="g2btn" class="btn b-pink"><span class="L en">Race! 🏁</span><span class="L ta">பந்தயம்! 🏁</span></button></div>
+        <p class="note" id="g2note"><span class="L en">Press Race and see who reaches the fuel first.</span><span class="L ta">பந்தயத்தை அழுத்தி, எரிபொருளை முதலில் யார் அடைகிறார் எனப் பாருங்கள்.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY 3 + GAME 3 (LOOP) ============ -->
+<section class="sec pat-dots-p" style="border-bottom-color:var(--purple);">
+  <div class="wrap">
+    <div class="tale reveal">
+      <span class="who"><span class="L en">The Magic Loop</span><span class="L ta">மந்திரச் சுழற்சி</span></span>
+      <p class="story" style="margin:0;">
+        <span class="L en">So heat can split water. But scientists at <span class="big">BARC</span> found a smarter path than brute force. They hire two "helpers", <span class="big">Copper</span> and <span class="big">Chlorine</span>, who carry the water around a loop of four stations. Hydrogen and oxygen pop out along the way, and the two helpers return home totally unharmed, ready for the next round. The helpers are borrowed, never burned.</span>
+        <span class="L ta"><span class="big">BARC</span> விஞ்ஞானிகள் மூர்க்கத்தனத்தை விட புத்திசாலித்தனமான வழியைக் கண்டனர். <span class="big">தாமிரம்</span>, <span class="big">குளோரின்</span> என்ற இரு "உதவியாளர்களை"ப் பணியமர்த்தினர். இவர்கள் நீரை நான்கு நிலையங்களின் சுழற்சியில் சுற்றிக் கொண்டு செல்கின்றனர். வழியில் ஹைட்ரஜனும் ஆக்சிஜனும் வெளிவருகின்றன; இரு உதவியாளர்களும் சிறிதும் பாதிக்கப்படாமல் வீடு திரும்பி அடுத்த சுற்றுக்குத் தயார். உதவியாளர்கள் கடன் வாங்கப்பட்டவர்கள்; எரிக்கப்படுபவர்கள் அல்ல.</span>
+      </p>
+    </div>
+    <div class="game reveal" id="g3">
+      <span class="game-tag pill b-purple"><span class="L en">GAME 3 · The Cu–Cl Loop ♻️</span><span class="L ta">விளையாட்டு 3 · Cu–Cl சுழற்சி ♻️</span></span>
+      <h2><span class="L en">Run the Copper–Chlorine loop</span><span class="L ta">தாமிரம்–குளோரின் சுழற்சியை இயக்கு</span></h2>
+      <p class="lead"><span class="L en">Tap the stations <b>1 → 2 → 3 → 4</b> in order. Watch hydrogen and oxygen come out while copper and chlorine keep getting reused.</span><span class="L ta">நிலையங்களை <b>1 → 2 → 3 → 4</b> வரிசையில் தட்டுங்கள். தாமிரமும் குளோரினும் மீண்டும் பயன்படும்போது ஹைட்ரஜனும் ஆக்சிஜனும் வெளிவருவதைப் பாருங்கள்.</span></p>
+      <div class="playzone" style="display:flex;flex-direction:column;align-items:center;">
+        <svg id="g3svg" viewBox="0 0 300 240" style="width:100%;max-width:400px;overflow:visible;">
+          <circle cx="150" cy="120" r="82" fill="none" stroke="#1E293B" stroke-width="3" stroke-dasharray="7 9" opacity=".35"/>
+          <g id="g3helpers">
+            <circle cx="132" cy="120" r="17" fill="#FFD4A6" stroke="#1E293B" stroke-width="4"/><text x="132" y="125" text-anchor="middle" font-size="11" font-weight="900" fill="#1E293B">Cu</text>
+            <circle cx="168" cy="120" r="17" fill="#C6E86B" stroke="#1E293B" stroke-width="4"/><text x="168" y="125" text-anchor="middle" font-size="11" font-weight="900" fill="#1E293B">Cl</text>
+          </g>
+          <g class="loop-station next" data-step="1"><circle cx="150" cy="30" r="26" fill="#A6D4FF" stroke="#1E293B" stroke-width="4"/><text x="150" y="27" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">1</text><text x="150" y="42" text-anchor="middle" font-size="8" font-weight="800" fill="#1E293B">+H₂O</text></g>
+          <g class="loop-station" data-step="2"><circle cx="240" cy="120" r="26" fill="#FFF0A6" stroke="#1E293B" stroke-width="4"/><text x="240" y="117" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">2</text><text x="240" y="132" text-anchor="middle" font-size="8" font-weight="800" fill="#1E293B">O₂ out</text></g>
+          <g class="loop-station" data-step="3"><circle cx="150" cy="210" r="26" fill="#A6FFAF" stroke="#1E293B" stroke-width="4"/><text x="150" y="207" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">3</text><text x="150" y="222" text-anchor="middle" font-size="8" font-weight="800" fill="#1E293B">H₂ out</text></g>
+          <g class="loop-station" data-step="4"><circle cx="60" cy="120" r="26" fill="#FFD4A6" stroke="#1E293B" stroke-width="4"/><text x="60" y="117" text-anchor="middle" font-size="15" font-weight="900" fill="#1E293B">4</text><text x="60" y="132" text-anchor="middle" font-size="8" font-weight="800" fill="#1E293B">reset</text></g>
+          <g id="g3out"></g>
+        </svg>
+        <div class="row" style="margin-top:6px;">
+          <span class="caption"><span class="L en">Laps</span><span class="L ta">சுற்றுகள்</span>: <b id="g3laps">0</b></span>
+          <span class="caption"><span class="L en">Cu &amp; Cl used up</span><span class="L ta">Cu &amp; Cl செலவு</span>: <b>0 ♻️</b></span>
+        </div>
+        <button id="g3reset" class="btn b-white mt2" style="display:none;font-size:.85rem;padding:8px 18px;"><span class="L en">Reset ↺</span><span class="L ta">மீட்டமை ↺</span></button>
+        <p class="note" id="g3note"><span class="L en">Tap station 1 to begin the loop.</span><span class="L ta">சுழற்சியைத் தொடங்க நிலையம் 1-ஐத் தட்டுங்கள்.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCIENCE: CORROSIVE MONSTER + GAME 4 ============ -->
+<section id="monster" class="sec dark" style="border-bottom-color:var(--copper);">
+  <div class="wrap">
+    <div class="tale reveal">
+      <span class="who"><span class="L en">The Hard Part 👾</span><span class="L ta">கடினமான பகுதி 👾</span></span>
+      <h2><span class="L en">The Corrosive Monster</span><span class="L ta">அரிக்கும் அரக்கன்</span></h2>
+    </div>
+    <div class="card reveal" style="padding:26px 22px;margin-top:8px;background:#fff;">
+      <p class="story" style="margin:0 0 14px;">
+        <span class="L en">If this is so efficient, why hadn't anyone done it before? Because handling <span class="big">chlorine gas at 500°C</span> is an absolute nightmare.</span>
+        <span class="L ta">இது இவ்வளவு திறமையானது என்றால், ஏன் இதுவரை யாரும் செய்யவில்லை? ஏனெனில் <span class="big">500°C வெப்பத்தில் குளோரின் வாயுவை</span>க் கையாள்வது ஒரு பயங்கரக் கனவு.</span>
+      </p>
+      <p class="story" style="margin:0;">
+        <span class="L en">Hot chlorine eats through normal steel pipes like acid through paper. India's scientists had to invent custom glass-lined equipment and hyper-specialised alloys just to keep the chemical monster inside its cage. Engineering this took years of silent, meticulous research.</span>
+        <span class="L ta">சூடான குளோரின் சாதாரண எஃகுக் குழாய்களை, அமிலம் காகிதத்தை அரிப்பதுபோல் அரித்துவிடும். அந்த வேதியியல் அரக்கனை அதன் கூண்டுக்குள் அடைத்து வைக்கவே, இந்திய விஞ்ஞானிகள் தனிச்சிறப்பு கண்ணாடிப் பூச்சு கருவிகளையும் மிகச் சிறப்பு உலோகக் கலவைகளையும் கண்டுபிடிக்க வேண்டியிருந்தது. இதை வடிவமைக்க பல ஆண்டுகள் அமைதியான, நுணுக்கமான ஆராய்ச்சி தேவைப்பட்டது.</span>
+      </p>
+      <button class="share-line" data-share="monster"><span class="L en">↗ share this</span><span class="L ta">↗ இதைப் பகிர</span></button>
+    </div>
+    <div class="game reveal" id="g4" style="margin-top:26px;">
+      <span class="game-tag pill b-orange"><span class="L en">GAME 4 · Cage the Monster 🛡️</span><span class="L ta">விளையாட்டு 4 · அரக்கனை அடை 🛡️</span></span>
+      <h2><span class="L en">Cage the corrosive monster</span><span class="L ta">அரிக்கும் அரக்கனை அடை</span></h2>
+      <p class="lead"><span class="L en">The chlorine monster is loose in a 500°C pipe. Pick the material that can hold it. Choose wisely!</span><span class="L ta">குளோரின் அரக்கன் 500°C குழாயில் தப்பியுள்ளான். அதைத் தாங்கும் பொருளைத் தேர்வுசெய்யுங்கள். கவனமாகத் தேர்ந்தெடுங்கள்!</span></p>
+      <div class="playzone" style="display:flex;flex-direction:column;align-items:center;">
+        <svg id="g4svg" viewBox="0 0 260 120" style="width:100%;max-width:300px;">
+          <rect x="20" y="42" width="220" height="36" rx="8" fill="#e8eef5" stroke="#1E293B" stroke-width="4"/>
+          <g id="g4monster">
+            <circle cx="130" cy="60" r="20" fill="#C6E86B" stroke="#1E293B" stroke-width="4"/>
+            <circle cx="123" cy="56" r="3.5" fill="#1E293B"/><circle cx="137" cy="56" r="3.5" fill="#1E293B"/>
+            <path d="M121 68 q9 7 18 0" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+            <path d="M118 46 l4 -7 l4 7 M134 46 l4 -7 l4 7" fill="none" stroke="#1E293B" stroke-width="3"/>
+          </g>
+          <text x="130" y="104" text-anchor="middle" font-size="10" font-weight="900" fill="#C77B3A">Cl₂ · 500°C 🔥</text>
+        </svg>
+        <div class="row mt2" id="g4choices">
+          <button class="btn b-white mono-choice" data-ok="0"><span class="L en">🔩 Normal Steel</span><span class="L ta">🔩 சாதாரண எஃகு</span></button>
+          <button class="btn b-white mono-choice" data-ok="0"><span class="L en">🧴 Plastic</span><span class="L ta">🧴 பிளாஸ்டிக்</span></button>
+          <button class="btn b-white mono-choice" data-ok="1"><span class="L en">🛡️ Glass-lined alloy</span><span class="L ta">🛡️ கண்ணாடிப்பூச்சு கலவை</span></button>
+        </div>
+        <button id="g4reset" class="btn b-white mt2" style="display:none;font-size:.85rem;padding:8px 18px;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button>
+        <p class="note" id="g4note"><span class="L en">Which material can cage hot chlorine?</span><span class="L ta">சூடான குளோரினை எந்தப் பொருள் அடைக்க முடியும்?</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY 5 + GAME 5 (GOLDILOCKS) ============ -->
+<section class="sec pat-graph tint-peach" style="border-bottom-color:var(--orange);">
+  <div class="wrap">
+    <div class="tale reveal">
+      <span class="who"><span class="L en">Just-Right Heat</span><span class="L ta">சரியான வெப்பம்</span></span>
+      <p class="story" style="margin:0;">
+        <span class="L en">Here is the quiet genius of it. Many water-splitting recipes need blazing <span class="big">800°C or more</span>, that alone needs an exotic reactor. But the Copper–Chlorine recipe is happy at only about <span class="big">530°C</span>. And guess what the trusty old Fast Breeder Test Reactor gives off? About <span class="big">520°C</span>. Like a lid that fits the pot perfectly.</span>
+        <span class="L ta">இதன் அமைதியான மேதைமை இதுதான். பல நீர்-பிரித்தல் முறைகளுக்கு கடும் <span class="big">800°C அல்லது அதற்கு மேல்</span> தேவை, அதற்கே ஒரு அபூர்வ உலை வேண்டும். ஆனால் தாமிரம்–குளோரின் முறைக்கு சுமார் <span class="big">530°C</span> போதும். நம்பகமான பழைய அதிவேக சோதனை ஈனுலை எவ்வளவு தருகிறது? சுமார் <span class="big">520°C</span>. பாத்திரத்திற்குச் சரியாகப் பொருந்தும் மூடி போல.</span>
+      </p>
+    </div>
+    <div class="game reveal" id="g5">
+      <span class="game-tag pill b-orange"><span class="L en">GAME 5 · Just-Right Heat 🌡️</span><span class="L ta">விளையாட்டு 5 · சரியான வெப்பம் 🌡️</span></span>
+      <h2><span class="L en">Find the "just right" heat</span><span class="L ta">"சரியான" வெப்பத்தைக் கண்டுபிடி</span></h2>
+      <p class="lead"><span class="L en">Slide the dial into the green zone where the reactor and the recipe agree.</span><span class="L ta">உலையும் முறையும் ஒத்துப்போகும் பச்சை மண்டலத்திற்கு டயலை நகர்த்துங்கள்.</span></p>
+      <div class="playzone">
+        <div style="display:flex;justify-content:space-between;font-size:.75rem;font-weight:900;color:#64748b;margin-bottom:4px;"><span>100°C</span><span style="color:var(--ink);"><span class="L en">just right</span><span class="L ta">சரியானது</span></span><span>1000°C</span></div>
+        <div style="position:relative;height:30px;border:3px solid var(--ink);border-radius:999px;overflow:hidden;margin-bottom:8px;background:linear-gradient(90deg,#A6D4FF 0%,#A6FFAF 44%,#A6FFAF 52%,#FFF0A6 60%,#FFD4A6 78%,#FFA6C9 100%);">
+          <div style="position:absolute;top:0;bottom:0;left:44%;width:8%;background:rgba(30,41,59,.10);border-left:2px dashed #1E293B;border-right:2px dashed #1E293B;"></div>
+        </div>
+        <input id="g5range" type="range" min="100" max="1000" value="100" step="10" style="width:100%;accent-color:#C77B3A;">
+        <div class="row mt2">
+          <span class="pill"><span id="g5temp">100</span>°C</span>
+          <span id="g5fbtr" class="pill b-blue" style="opacity:.4;font-size:.75rem;padding:5px 12px;">FBTR ≈ 520°C</span>
+          <span id="g5cucl" class="pill b-green" style="opacity:.4;font-size:.75rem;padding:5px 12px;">Cu–Cl ≤ 530°C</span>
+        </div>
+        <p class="note" id="g5note"><span class="L en">Drag the slider to warm things up.</span><span class="L ta">ஸ்லைடரை இழுத்து வெப்பத்தை உயர்த்துங்கள்.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY 6 + GAME 6 (RAINBOW) ============ -->
+<section class="sec pat-ruled tint-rose" style="border-bottom-color:var(--pink);">
+  <div class="wrap-lg">
+    <div class="tale reveal" style="max-width:760px;margin-left:auto;margin-right:auto;">
+      <span class="who"><span class="L en">Which Hydrogen?</span><span class="L ta">எந்த ஹைட்ரஜன்?</span></span>
+      <p class="story" style="margin:0;">
+        <span class="L en">Not all hydrogen is equal. The gas is colourless, but people give it "colours" based on <span class="big">how it was made</span>. Most hydrogen today is dirty. Where does India's new heat-driven method sit on this rainbow? Flip the cards to find out.</span>
+        <span class="L ta">எல்லா ஹைட்ரஜனும் ஒன்றல்ல. வாயு நிறமற்றது, ஆனால் அது <span class="big">எப்படித் தயாரானது</span> என்பதைக் கொண்டு மக்கள் அதற்கு "நிறங்கள்" தருகிறார்கள். இன்று பெரும்பாலான ஹைட்ரஜன் அசுத்தமானது. இந்தியாவின் புதிய வெப்ப முறை இந்த வானவில்லில் எங்கே? அறிய அட்டைகளைப் புரட்டுங்கள்.</span>
+      </p>
+    </div>
+    <div class="game reveal" id="g6">
+      <span class="game-tag pill b-pink"><span class="L en">GAME 6 · Hydrogen Rainbow 🌈</span><span class="L ta">விளையாட்டு 6 · ஹைட்ரஜன் வானவில் 🌈</span></span>
+      <h2><span class="L en">Not all hydrogen is clean</span><span class="L ta">எல்லா ஹைட்ரஜனும் தூய்மை அல்ல</span></h2>
+      <p class="lead"><span class="L en">Flip all four cards.</span><span class="L ta">நான்கு அட்டைகளையும் புரட்டுங்கள்.</span></p>
+      <div id="g6grid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;">
+        <div class="flip" data-rc="grey" style="height:180px;"><div class="fin"><div class="ff card" style="background:#e2e8f0;"><span style="font-size:2.4rem;">🏭</span><b><span class="L en">Grey</span><span class="L ta">சாம்பல்</span></b><span style="font-size:.72rem;color:#64748b;"><span class="L en">tap to flip</span><span class="L ta">புரட்ட தட்டு</span></span></div><div class="fb card" style="background:#cbd5e1;"><b style="font-size:.9rem;"><span class="L en">Made from coal / gas.</span><span class="L ta">நிலக்கரி / எரிவாயுவில்.</span></b><span style="font-size:.78rem;"><span class="L en">Makes lots of CO₂.</span><span class="L ta">நிறைய CO₂ வெளியேற்றும்.</span></span><span class="pill" style="font-size:.65rem;padding:3px 10px;background:#fff;"><span class="L en">❌ ~95% of today's H₂</span><span class="L ta">❌ இன்றைய H₂-ல் ~95%</span></span></div></div></div>
+        <div class="flip" data-rc="green" style="height:180px;"><div class="fin"><div class="ff card" style="background:#A6FFAF;"><span style="font-size:2.4rem;">🌬️</span><b><span class="L en">Green</span><span class="L ta">பசுமை</span></b><span style="font-size:.72rem;color:#475569;"><span class="L en">tap to flip</span><span class="L ta">புரட்ட தட்டு</span></span></div><div class="fb card" style="background:#7fe08a;"><b style="font-size:.9rem;"><span class="L en">Sun / wind electricity splits water.</span><span class="L ta">சூரிய / காற்று மின்சாரம் நீரைப் பிரிக்கும்.</span></b><span class="pill" style="font-size:.65rem;padding:3px 10px;background:#fff;"><span class="L en">✅ clean, but pricey</span><span class="L ta">✅ தூய்மை, ஆனால் விலை அதிகம்</span></span></div></div></div>
+        <div class="flip" data-rc="pink" style="height:180px;"><div class="fin"><div class="ff card" style="background:#FFA6C9;"><span style="font-size:2.4rem;">⚛️</span><b><span class="L en">Pink</span><span class="L ta">இளஞ்சிவப்பு</span></b><span style="font-size:.72rem;color:#475569;"><span class="L en">tap to flip</span><span class="L ta">புரட்ட தட்டு</span></span></div><div class="fb card" style="background:#f77fab;"><b style="font-size:.86rem;"><span class="L en">Usual pink route: nuclear makes <i>electricity</i> first, then that splits water.</span><span class="L ta">வழக்கமான இளஞ்சிவப்பு வழி: அணுசக்தி முதலில் <i>மின்சாரம்</i> தயாரிக்கும்; பின் அது நீரைப் பிரிக்கும்.</span></b><span class="pill" style="font-size:.65rem;padding:3px 10px;background:#fff;"><span class="L en">✅ clean · runs 24/7</span><span class="L ta">✅ தூய்மை · 24/7 இயங்கும்</span></span></div></div></div>
+        <div class="flip" data-rc="magic" style="height:180px;"><div class="fin"><div class="ff card" style="background:#FFF0A6;"><span style="font-size:2.4rem;">🔥</span><b style="text-align:center;line-height:1.1;"><span class="L en">India's Way</span><span class="L ta">இந்திய முறை</span></b><span style="font-size:.72rem;color:#475569;"><span class="L en">tap to flip</span><span class="L ta">புரட்ட தட்டு</span></span></div><div class="fb card" style="background:#FFD4A6;"><b style="font-size:.88rem;"><span class="L en">Nuclear <b style="color:#B45309;">HEAT</b> splits water directly, no electricity step!</span><span class="L ta">அணு <b style="color:#B45309;">வெப்பம்</b> நேரடியாக நீரைப் பிரிக்கும், மின்சாரப் படியே இல்லை!</span></b><span class="pill" style="font-size:.65rem;padding:3px 10px;background:#fff;"><span class="L en">✅ clean · world-first</span><span class="L ta">✅ தூய்மை · உலக முதல்</span></span></div></div></div>
+      </div>
+      <p class="note" id="g6note"><span class="L en">Flip all four to compare.</span><span class="L ta">ஒப்பிட நான்கையும் புரட்டுங்கள்.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY 8 + GAME 8 (DELIVER) ============ -->
+<section id="g8" class="sec pat-dots tint-sky" style="border-bottom-color:var(--blue);">
+  <div class="wrap-lg">
+    <div class="tale reveal" style="max-width:760px;margin-left:auto;margin-right:auto;">
+      <span class="who"><span class="L en">Where It All Goes</span><span class="L ta">எங்கே செல்கிறது</span></span>
+      <p class="story" style="margin:0;">
+        <span class="L en">So we have clean hydrogen, made cleverly and cheaply. Who needs it most? Not your phone or your car, those can run on batteries. It's the <span class="big">heavy giants</span>: steelmaking, fertiliser, refineries, ships and planes. They need a real fuel, and hydrogen is their best shot at going green. Deliver a canister to each.</span>
+        <span class="L ta">இப்போது புத்திசாலித்தனமாகவும் மலிவாகவும் தயாரிக்கப்பட்ட தூய ஹைட்ரஜன் நம்மிடம் உள்ளது. யாருக்கு மிகவும் தேவை? உங்கள் தொலைபேசி அல்லது காருக்கு அல்ல, அவை பேட்டரியில் இயங்கும். <span class="big">பெரும் தொழில்கள்</span>தான்: எஃகு, உரம், சுத்திகரிப்பு, கப்பல்கள், விமானங்கள். அவற்றுக்கு உண்மையான எரிபொருள் தேவை; பசுமையாக மாற ஹைட்ரஜனே சிறந்த வாய்ப்பு. ஒவ்வொன்றுக்கும் ஒரு கேன் வழங்குங்கள்.</span>
+      </p>
+    </div>
+    <div class="game reveal">
+      <span class="game-tag pill b-blue"><span class="L en">GAME 7 · Deliver It 🚚</span><span class="L ta">விளையாட்டு 7 · வழங்கு 🚚</span></span>
+      <h2><span class="L en">Deliver clean hydrogen</span><span class="L ta">தூய ஹைட்ரஜனை வழங்கு</span></h2>
+      <p class="lead"><span class="L en">Tap each hard-to-clean industry to deliver.</span><span class="L ta">சுத்தம் செய்ய கடினமான ஒவ்வொரு தொழிலையும் தட்டி வழங்குங்கள்.</span></p>
+      <div id="g8grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center;">
+        <div class="factory card" data-f="steel" style="padding:14px 6px;"><div style="font-size:1.9rem;">🏗️<div class="use"><span class="L en">Hydrogen replaces coking coal to strip oxygen from iron ore. Electricity can't do that chemistry.</span><span class="L ta">இரும்புத் தாதுவிலிருந்து ஆக்சிஜனை நீக்க நிலக்கரிக்குப் பதிலாக ஹைட்ரஜன். மின்சாரம் இந்த வேதிவினையைச் செய்யாது.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Steel</span><span class="L ta">எஃகு</span></div></div>
+        <div class="factory card" data-f="fert" style="padding:14px 6px;"><div style="font-size:1.9rem;">🌱<div class="use"><span class="L en">Hydrogen + nitrogen → ammonia → urea. Every bag of fertiliser starts as hydrogen.</span><span class="L ta">ஹைட்ரஜன் + நைட்ரஜன் → அம்மோனியா → யூரியா. ஒவ்வொரு உரப் பையும் ஹைட்ரஜனில் தொடங்குகிறது.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Fertiliser</span><span class="L ta">உரம்</span></div></div>
+        <div class="factory card" data-f="ref" style="padding:14px 6px;"><div style="font-size:1.9rem;">🛢️<div class="use"><span class="L en">Refineries need hydrogen to strip sulphur out of diesel and petrol.</span><span class="L ta">டீசல், பெட்ரோலிலிருந்து கந்தகத்தை நீக்க சுத்திகரிப்பு நிலையங்களுக்கு ஹைட்ரஜன் தேவை.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Refinery</span><span class="L ta">சுத்திகரிப்பு</span></div></div>
+        <div class="factory card" data-f="ship" style="padding:14px 6px;"><div style="font-size:1.9rem;">🚢<div class="use"><span class="L en">Cargo ships cross oceans for weeks. Batteries are far too heavy; green ammonia carries hydrogen instead.</span><span class="L ta">சரக்குக் கப்பல்கள் வாரக்கணக்கில் பயணிக்கும். பேட்டரி மிகக் கனமானது; பசுமை அம்மோனியா ஹைட்ரஜனைச் சுமக்கிறது.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Ships</span><span class="L ta">கப்பல்</span></div></div>
+        <div class="factory card" data-f="plane" style="padding:14px 6px;"><div style="font-size:1.9rem;">✈️<div class="use"><span class="L en">Jets need dense fuel. Hydrogen-made e-kerosene fits existing engines.</span><span class="L ta">விமானங்களுக்கு அடர்த்தியான எரிபொருள் தேவை. ஹைட்ரஜனில் செய்யப்பட்ட e-கெரோசின் இப்போதைய என்ஜின்களுக்குப் பொருந்தும்.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Planes</span><span class="L ta">விமானம்</span></div></div>
+        <div class="factory card" data-f="truck" style="padding:14px 6px;"><div style="font-size:1.9rem;">🚛<div class="use"><span class="L en">Long-haul trucks refuel in minutes with fuel cells; big batteries steal payload.</span><span class="L ta">நெடுந்தூர லாரிகள் எரிபொருள் கலங்களால் நிமிடங்களில் நிரப்பப்படும்; பெரிய பேட்டரி சரக்கு எடையைத் திருடும்.</span></div></div><div style="font-size:.78rem;font-weight:900;margin-top:4px;"><span class="L en">Trucks</span><span class="L ta">லாரி</span></div></div>
+      </div>
+      <p class="note" id="g8note"><span class="L en">Delivered: 0 of 6.</span><span class="L ta">வழங்கியது: 6-ல் 0.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ECONOMICS (gamified stat cards) + GAME 7 ============ -->
+<section id="econ" class="sec pat-grid tint-butter" style="border-bottom-color:var(--yellow);">
+  <div class="wrap-lg">
+    <div class="tale reveal">
+      <span class="who"><span class="L en">The Money Question 💰</span><span class="L ta">பணக் கேள்வி 💰</span></span>
+      <h2><span class="L en">Why does India need this?</span><span class="L ta">இது இந்தியாவுக்கு ஏன் தேவை?</span></h2>
+      <p class="lead" style="max-width:640px;margin:0 auto;"><span class="L en">Clean is nice. But this is really about money, security and keeping the lights on. Tap each card to flip it.</span><span class="L ta">தூய்மை நல்லது. ஆனால் இது உண்மையில் பணம், பாதுகாப்பு, விளக்குகளை எரியவைப்பது பற்றியது. புரட்ட ஒவ்வொரு அட்டையையும் தட்டுங்கள்.</span></p>
+    </div>
+    <div class="game reveal" style="margin-top:30px;">
+      <span class="game-tag pill b-green"><span class="L en">GAME 8 · Money Cards 🃏</span><span class="L ta">விளையாட்டு 8 · பணம் அட்டைகள் 🃏</span></span>
+      <p class="lead" style="margin-top:6px;"><span class="L en">Flip all eight to unlock this tile.</span><span class="L ta">இந்தக் கட்டத்தைத் திறக்க எட்டையும் புரட்டுங்கள்.</span></p>
+    <div id="ecoGrid" style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:16px;">
+      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="6"><div class="fin"><div class="ff card" style="background:var(--blue);"><span style="font-size:2.6rem;">🛢️</span><b><span class="L en">India Already Uses It</span><span class="L ta">இந்தியா ஏற்கெனவே பயன்படுத்துகிறது</span></b></div><div class="fb card" style="background:#fff;"><b style="font-size:2.4rem;color:var(--copper);"><span class="L en eco-num">6</span><span class="L ta eco-num">60</span></b><span style="font-size:.78rem;"><span class="L en">million tonnes of hydrogen a year, mostly for refineries and fertiliser, and almost all of it is grey.</span><span class="L ta">லட்சம் டன் ஹைட்ரஜன் ஆண்டுக்கு, பெரும்பாலும் சுத்திகரிப்பு &amp; உரத்திற்கு. கிட்டத்தட்ட முழுவதும் சாம்பல்.</span></span></div></div></div>
+      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="9"><div class="fin"><div class="ff card" style="background:var(--green);"><span style="font-size:2.6rem;">💧</span><b><span class="L en">Water In, Fuel Out</span><span class="L ta">நீர் உள்ளே, எரிபொருள் வெளியே</span></b></div><div class="fb card" style="background:#fff;"><b style="font-size:2.2rem;color:var(--copper);"><span class="eco-num">9</span><span class="L en">L</span><span class="L ta"> லிட்டர்</span></b><span style="font-size:.78rem;"><span class="L en">of water make 1 kg of hydrogen. The only other output is breathable oxygen.</span><span class="L ta">நீரில் 1 கிலோ ஹைட்ரஜன். மற்ற ஒரே வெளியீடு சுவாசிக்கத்தக்க ஆக்சிஜன்.</span></span></div></div></div>      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="100"><div class="fin"><div class="ff card" style="background:var(--yellow);"><span style="font-size:2.6rem;">💰</span><b><span class="L en">The Holy Grail Cost</span><span class="L ta">தேடும் இலக்கு விலை</span></b></div><div class="fb card" style="background:#fff;"><b class="eco-num" style="font-size:2.4rem;color:var(--copper);">₹100</b><span style="font-size:.78rem;"><span class="L en">/kg is the dream (the "$1 per kg" goal). Green hydrogen today: ~₹300–400/kg.</span><span class="L ta">/கிலோ என்பது கனவு ("$1 per kg" இலக்கு). இன்று பசுமை ஹைட்ரஜன்: ~₹300–400/கிலோ.</span></span></div></div></div>
+      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="90"><div class="fin"><div class="ff card" style="background:var(--blue);"><span style="font-size:2.6rem;">🕒</span><b><span class="L en">Runs 24/7</span><span class="L ta">24/7 இயங்கும்</span></b></div><div class="fb card" style="background:#fff;"><b class="eco-num" style="font-size:2.4rem;color:var(--copper);">90%</b><span style="font-size:.78rem;"><span class="L en">capacity factor for nuclear. Solar manages only ~20%. Industry needs steady, round-the-clock supply.</span><span class="L ta">அணுசக்தியின் திறன் காரணி. சூரியன் ~20% மட்டுமே. தொழிற்சாலைக்கு தொடர்ச்சியான வழங்கல் தேவை.</span></span></div></div></div>
+      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="88"><div class="fin"><div class="ff card" style="background:var(--pink);"><span style="font-size:2.6rem;">🛡️</span><b><span class="L en">Energy Security</span><span class="L ta">எரிசக்திப் பாதுகாப்பு</span></b></div><div class="fb card" style="background:#fff;"><b class="eco-num" style="font-size:2.4rem;color:var(--copper);">88%</b><span style="font-size:.78rem;"><span class="L en">of India's oil is imported. Hydrogen from home-grown uranium &amp; thorium cuts that dependence.</span><span class="L ta">இந்தியாவின் எண்ணெயில் இறக்குமதி. சொந்த யுரேனியம் &amp; தோரியத்தில் ஹைட்ரஜன் இந்தச் சார்பைக் குறைக்கும்.</span></span></div></div></div>
+      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="400"><div class="fin"><div class="ff card" style="background:var(--green);"><span style="font-size:2.6rem;">🗺️</span><b><span class="L en">Tiny Land Footprint</span><span class="L ta">சிறிய நிலப்பரப்பு</span></b></div><div class="fb card" style="background:#fff;"><b style="font-size:2.2rem;color:var(--copper);">1⁄<span class="eco-num">400</span></b><span style="font-size:.78rem;"><span class="L en">Nuclear needs a tiny fraction of the land a solar farm needs for the same power.</span><span class="L ta">அதே சக்திக்கு சூரிய பண்ணைக்குத் தேவையான நிலத்தின் சிறு பகுதியே அணுசக்திக்குப் போதும்.</span></span></div></div></div>
+      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="6"><div class="fin"><div class="ff card" style="background:var(--purple);color:#fff;"><span style="font-size:2.6rem;">🎯</span><b><span class="L en">The 2030 Mission</span><span class="L ta">2030 இலக்கு</span></b></div><div class="fb card" style="background:#fff;"><b style="font-size:2.4rem;color:var(--copper);"><span class="L en eco-num">5</span><span class="L ta eco-num">50</span></b><span style="font-size:.78rem;"><span class="L en">million tonnes of clean hydrogen a year by 2030, India's ₹19,744 cr National Green Hydrogen Mission.</span><span class="L ta">லட்சம் டன் தூய ஹைட்ரஜன், 2030-க்குள் ஆண்டுக்கு. ₹19,744 கோடி தேசிய பசுமை ஹைட்ரஜன் திட்டம்.</span></span></div></div></div>
+      <div class="flip eco" style="flex:0 0 auto;width:min(100%,260px);height:200px;" data-count="4"><div class="fin"><div class="ff card" style="background:var(--orange);"><span style="font-size:2.6rem;">🏭</span><b><span class="L en">Jobs Batteries Can't Do</span><span class="L ta">பேட்டரி செய்யாத வேலைகள்</span></b></div><div class="fb card" style="background:#fff;"><b class="eco-num" style="font-size:2.4rem;color:var(--copper);">4</b><span style="font-size:.78rem;"><span class="L en">giants: steel, fertiliser, refining, shipping. None of them can run on batteries. They need a clean fuel.</span><span class="L ta">பெரும் தொழில்கள்: எஃகு, உரம், சுத்திகரிப்பு, கப்பல். எதுவும் பேட்டரியில் இயங்கா. தூய எரிபொருள் தேவை.</span></span></div></div></div>
+
+    </div>
+    </div>
+
+    <div class="game reveal" id="g8sec2" style="margin-top:30px;max-width:760px;margin-left:auto;margin-right:auto;">
+      <span class="game-tag pill b-yellow"><span class="L en">GAME 9 · Cost Crash 💥</span><span class="L ta">விளையாட்டு 9 · விலை வீழ்ச்சி 💥</span></span>
+      <h2><span class="L en">Crash the price to the Holy Grail</span><span class="L ta">விலையை இலக்கு வரை வீழ்த்து</span></h2>
+      <p class="lead"><span class="L en">Green hydrogen starts around ₹350/kg. Tap <b>Innovate</b>, better tech, scale, cheap heat, and drive the cost down to the ₹100 dream line.</span><span class="L ta">பசுமை ஹைட்ரஜன் ~₹350/கிலோவில் தொடங்குகிறது. <b>புதுமை</b>-ஐத் தட்டி, சிறந்த தொழில்நுட்பம், அளவு, மலிவு வெப்பம், விலையை ₹100 கனவுக் கோட்டுக்குக் கொண்டு வாருங்கள்.</span></p>
+      <div class="playzone" style="display:flex;flex-direction:column;align-items:center;">
+        <div style="display:flex;align-items:flex-end;gap:22px;height:180px;">
+          <div style="display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative;">
+            <div id="g7bar" style="width:70px;background:linear-gradient(#FFA6C9,#f77fab);border:3px solid var(--ink);border-radius:8px 8px 0 0;height:160px;transition:height .18s cubic-bezier(.34,1.5,.64,1);"></div>
+          </div>
+          <div style="text-align:left;font-weight:900;">
+            <div style="font-size:2rem;color:var(--copper);">₹<span id="g7price">350</span></div>
+            <div style="font-size:.8rem;color:#64748b;"><span class="L en">per kg</span><span class="L ta">/கிலோ</span></div>
+            <div style="border-top:2px dashed var(--green);margin-top:14px;padding-top:6px;font-size:.78rem;color:#16a34a;">🎯 <span class="L en">Target ₹100</span><span class="L ta">இலக்கு ₹100</span></div>
+          </div>
+        </div>
+        <div class="row mt2"><button id="g7btn" class="btn b-green"><span class="L en">Innovate ⚙️</span><span class="L ta">புதுமை ⚙️</span></button><button id="g7reset" class="btn b-white" style="display:none;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button></div>
+        <p class="note" id="g7note"><span class="L en">Keep tapping to bring the cost down.</span><span class="L ta">விலையைக் குறைக்கத் தொடர்ந்து தட்டுங்கள்.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ STORY 9 + GAME 9 (WHAT'S NEXT) ============ -->
+<section id="future" class="sec dark" style="border-bottom-color:var(--purple);">
+  <div class="wrap">
+    <div class="tale reveal">
+      <span class="who"><span class="L en">What Happens Next 🚀</span><span class="L ta">அடுத்து என்ன 🚀</span></span>
+      <h2><span class="L en">A reactor built only for hydrogen</span><span class="L ta">ஹைட்ரஜனுக்காகவே ஒரு உலை</span></h2>
+      <p class="story" style="margin:0;">
+        <span class="L en">Kalpakkam's plant is a <span class="big">technology demonstrator</span>. It proves the idea works; it does not yet feed the country. For that, India needs a reactor designed from scratch to make heat for chemistry, not electricity for the grid.</span>
+        <span class="L ta">கல்பாக்கம் ஆலை ஒரு <span class="big">தொழில்நுட்ப செயல்விளக்கம்</span>. இந்த யோசனை வேலை செய்கிறது என நிரூபிக்கிறது; இன்னும் நாட்டுக்கு வழங்கவில்லை. அதற்கு, மின்சாரத்திற்கு அல்ல, வேதியியலுக்கு வெப்பம் தரும் வகையில் புதிதாக வடிவமைக்கப்பட்ட உலை இந்தியாவுக்குத் தேவை.</span>
+      </p>
+    </div>
+    <div class="card reveal" style="padding:26px 22px;background:#fff;">
+      <p class="story" style="margin:0 0 12px;">
+        <span class="L en">That is what BARC is building: a <span class="big">5 MWt High-Temperature Gas-Cooled Reactor</span>, purpose-made to feed a thermochemical hydrogen plant. The lead unit is proposed for BARC's campus at <span class="big">Visakhapatnam, Andhra Pradesh</span>.</span>
+        <span class="L ta">BARC உருவாக்குவது அதுதான்: வெப்பவேதியியல் ஹைட்ரஜன் ஆலைக்கு வெப்பம் தரவே வடிவமைக்கப்பட்ட <span class="big">5 MWt உயர்-வெப்பநிலை வாயு-குளிரூட்டிய உலை</span>. அதன் முதல் அலகு <span class="big">ஆந்திராவின் விசாகப்பட்டினத்தில்</span> உள்ள BARC வளாகத்தில் திட்டமிடப்பட்டுள்ளது.</span>
+      </p>
+      <p class="story" style="margin:0;">
+        <span class="L en">Kalpakkam borrowed spare heat from a 40-year-old test reactor. Vizag would be the first Indian reactor whose whole job is to make clean fuel. Demonstrator today; supplier tomorrow.</span>
+        <span class="L ta">கல்பாக்கம் 40 ஆண்டு பழமையான சோதனை உலையிலிருந்து மிச்ச வெப்பத்தைக் கடன் வாங்கியது. விசாகப்பட்டினம், தூய எரிபொருள் தயாரிப்பதே முழுப் பணியாகக் கொண்ட இந்தியாவின் முதல் உலையாக இருக்கும். இன்று செயல்விளக்கம்; நாளை வழங்குநர்.</span>
+      </p>
+      <button class="share-line" data-share="future"><span class="L en">↗ share this</span><span class="L ta">↗ இதைப் பகிர</span></button>
+    </div>
+    <div class="game reveal" id="g9" style="margin-top:26px;">
+      <span class="game-tag pill b-purple"><span class="L en">GAME 10 · Pick the Next Reactor 🚀</span><span class="L ta">விளையாட்டு 10 · அடுத்த உலையைத் தேர்வுசெய் 🚀</span></span>
+      <h2><span class="L en">What should India build next?</span><span class="L ta">இந்தியா அடுத்து எதைக் கட்ட வேண்டும்?</span></h2>
+      <p class="lead"><span class="L en">You need lots of steady, high-temperature heat, purpose-built for making hydrogen. Pick wisely.</span><span class="L ta">ஹைட்ரஜன் தயாரிக்கவே வடிவமைக்கப்பட்ட, நிலையான, உயர்-வெப்பநிலை வெப்பம் நிறைய தேவை. கவனமாகத் தேர்ந்தெடுங்கள்.</span></p>
+      <div class="playzone" style="display:flex;flex-direction:column;align-items:center;">
+        <div id="g9stage"><div id="g9crane">🏗️</div><div id="g9puff">💨</div><div id="g9tower"></div><div id="g9dome"></div><div id="g9base"></div></div>
+        <div class="row mt2" id="g9choices">
+          <button class="btn b-white mono-choice" data-ok="0"><span class="L en">☀️ A bigger solar farm</span><span class="L ta">☀️ பெரிய சூரிய பண்ணை</span></button>
+          <button class="btn b-white mono-choice" data-ok="0"><span class="L en">🏭 A coal plant</span><span class="L ta">🏭 நிலக்கரி ஆலை</span></button>
+          <button class="btn b-white mono-choice" data-ok="1"><span class="L en">⚛️ A 5 MWt HTGR at Vizag</span><span class="L ta">⚛️ விசாகப்பட்டினத்தில் 5 MWt HTGR</span></button>
+        </div>
+        <button id="g9reset" class="btn b-white mt2" style="display:none;font-size:.85rem;padding:8px 18px;"><span class="L en">Again ↺</span><span class="L ta">மீண்டும் ↺</span></button>
+        <p class="note" id="g9note"><span class="L en">Choose the reactor that makes heat for hydrogen.</span><span class="L ta">ஹைட்ரஜனுக்கு வெப்பம் தரும் உலையைத் தேர்ந்தெடுங்கள்.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIMELINE ============ -->
+<section id="timeline" class="sec pat-ruled" style="border-bottom-color:var(--yellow);">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow" style="border-color:var(--yellow);"><span class="L en">THE STORY ⏳</span><span class="L ta">கதை ⏳</span></span>
+      <h2><span class="L en">40 Years in the Making</span><span class="L ta">40 ஆண்டுகளின் பயணம்</span></h2>
+      <p class="lead"><span class="L en">Tap any card to open the details.</span><span class="L ta">விவரங்களைப் பார்க்க எந்த அட்டையையும் தட்டுங்கள்.</span></p>
+    </div>
+    <div class="mt3" style="display:flex;flex-direction:column;gap:16px;">
+      <div class="tl card hov reveal" style="padding:18px;cursor:pointer;" onclick="toggleTL(this)"><div style="display:flex;align-items:center;gap:14px;"><span class="pill b-blue" style="padding:5px 12px;font-size:.85rem;">1985</span><h3 style="flex:1;margin:0;"><span class="L en">A test reactor is born</span><span class="L ta">ஒரு சோதனை உலை பிறக்கிறது</span></h3><span class="tlb" style="font-weight:900;">▾</span></div><div class="tlc" style="display:none;margin-top:12px;"><span class="L en">The Fast Breeder Test Reactor (FBTR) goes critical at Kalpakkam, the world's first reactor to run on home-made plutonium-uranium carbide fuel. It becomes India's laboratory for fast-reactor science.</span><span class="L ta">அதிவேக சோதனை ஈனுலை (FBTR) கல்பாக்கத்தில் இயங்கத் தொடங்குகிறது, சொந்தமாகத் தயாரித்த புளூட்டோனியம்-யுரேனியம் கார்பைடு எரிபொருளில் இயங்கும் உலகின் முதல் உலை. இது இந்தியாவின் அதிவேக-உலை அறிவியல் ஆய்வகமாகிறது.</span></div></div>
+      <div class="tl card hov reveal" style="padding:18px;cursor:pointer;" onclick="toggleTL(this)"><div style="display:flex;align-items:center;gap:14px;"><span class="pill b-green" style="padding:5px 12px;font-size:.85rem;">1985–2025</span><h3 style="flex:1;margin:0;"><span class="L en">Four decades of mastery</span><span class="L ta">நான்கு தசாப்த தேர்ச்சி</span></h3><span class="tlb" style="font-weight:900;">▾</span></div><div class="tlc" style="display:none;margin-top:12px;"><span class="L en">Sodium coolant, new fuels, high temperatures: engineers learn to run a fast reactor safely for 40+ years. Meanwhile, BARC quietly perfects the indigenous Copper–Chlorine chemistry for splitting water with heat.</span><span class="L ta">சோடியம் குளிரூட்டி, புதிய எரிபொருள்கள், அதிக வெப்பநிலை: 40+ ஆண்டுகளாக அதிவேக உலையைப் பாதுகாப்பாக இயக்கப் பொறியாளர்கள் கற்கின்றனர். அதே நேரம், வெப்பத்தால் நீரைப் பிரிக்கும் சொந்த தாமிரம்–குளோரின் வேதியியலை BARC அமைதியாகச் செம்மைப்படுத்துகிறது.</span></div></div>
+      <div class="tl card hov reveal" style="padding:18px;cursor:pointer;" onclick="toggleTL(this)"><div style="display:flex;align-items:center;gap:14px;"><span class="pill b-purple" style="padding:5px 12px;font-size:.85rem;"><span class="L en">6 Apr 2026</span><span class="L ta">6 ஏப் 2026</span></span><h3 style="flex:1;margin:0;"><span class="L en">India enters Stage 2</span><span class="L ta">இந்தியா 2ம் கட்டத்தில்</span></h3><span class="tlb" style="font-weight:900;">▾</span></div><div class="tlc" style="display:none;margin-top:12px;"><span class="L en">The bigger 500 MWe Prototype Fast Breeder Reactor (PFBR) achieves first criticality, India officially steps into the second stage of Homi Bhabha's three-stage nuclear plan.</span><span class="L ta">பெரிய 500 MWe முன்மாதிரி அதிவேக ஈனுலை (PFBR) முதல்முறையாக இயங்குகிறது, ஹோமி பாபாவின் மூன்று-கட்ட அணுத் திட்டத்தின் இரண்டாம் கட்டத்தில் இந்தியா நுழைகிறது.</span></div></div>
+      <div class="tl card hov reveal" style="padding:18px;cursor:pointer;background:var(--yellow);" onclick="toggleTL(this)"><div style="display:flex;align-items:center;gap:14px;"><span class="pill b-pink" style="padding:5px 12px;font-size:.85rem;"><span class="L en">26 Jun 2026</span><span class="L ta">26 ஜூன் 2026</span></span><h3 style="flex:1;margin:0;"><span class="L en">🌍 World's first! H₂ from nuclear heat</span><span class="L ta">🌍 உலக முதல்! அணு வெப்பத்தில் H₂</span></h3><span class="tlb" style="font-weight:900;">▾</span></div><div class="tlc" style="display:none;margin-top:12px;"><span class="L en">The Department of Atomic Energy inaugurates the world's first hydrogen plant driven by nuclear heat, the Copper–Chlorine cycle fed by heat from the FBTR. A technology demonstrator that proves the idea works.</span><span class="L ta">அணுசக்தித் துறை, அணு வெப்பத்தால் இயங்கும் உலகின் முதல் ஹைட்ரஜன் ஆலையைத் திறந்து வைக்கிறது, FBTR வெப்பத்தால் இயக்கப்படும் தாமிரம்–குளோரின் சுழற்சி. இந்த யோசனை வேலை செய்கிறது என நிரூபிக்கும் தொழில்நுட்ப செயல்விளக்க ஆலை.</span></div></div>
+      <div class="tl card hov reveal" style="padding:18px;cursor:pointer;" onclick="toggleTL(this)"><div style="display:flex;align-items:center;gap:14px;"><span class="pill b-orange" style="padding:5px 12px;font-size:.85rem;"><span class="L en">NEXT 🚀</span><span class="L ta">அடுத்து 🚀</span></span><h3 style="flex:1;margin:0;"><span class="L en">A reactor built for hydrogen</span><span class="L ta">ஹைட்ரஜனுக்கே ஒரு உலை</span></h3><span class="tlb" style="font-weight:900;">▾</span></div><div class="tlc" style="display:none;margin-top:12px;"><span class="L en">BARC is developing a 5 MWt High-Temperature Gas-Cooled Reactor, purpose-built to feed thermochemical hydrogen. Its lead unit is proposed for BARC's Vizag campus in Andhra Pradesh, the next step toward large-scale, carbon-free hydrogen.</span><span class="L ta">வெப்பவேதியியல் ஹைட்ரஜனுக்கென்றே வடிவமைக்கப்பட்ட 5 MWt உயர்-வெப்பநிலை வாயு-குளிரூட்டிய உலையை BARC உருவாக்கி வருகிறது. அதன் முதல் அலகு ஆந்திராவின் விசாகப்பட்டினத்தில் திட்டமிடப்பட்டுள்ளது, பெரிய அளவிலான, கார்பன் இல்லாத ஹைட்ரஜனை நோக்கிய அடுத்த படி.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRIBUTE ============ -->
+<section class="sec pat-hatch" style="border-bottom:none;">
+  <div class="wrap center reveal">
+    <div class="card" style="background:var(--ink);color:#fff;padding:40px 24px;">
+      <div style="font-size:3rem;margin-bottom:12px;">🔬🇮🇳</div>
+      <h2 style="color:var(--yellow);"><span class="L en">From a Test Reactor to a World First</span><span class="L ta">சோதனை உலையிலிருந்து உலக முதலிடம் வரை</span></h2>
+      <p class="story" style="color:#e2e8f0;margin:0;">
+        <span class="L en">A little 40-megawatt test reactor that first stirred to life in 1985 has, four decades on, powered a world first. That is not luck. It is patience, and the quiet, stubborn brilliance of the scientists and engineers at IGCAR and BARC. Homi Bhabha sketched the three-stage road in the 1950s; this generation is still walking it, one careful step at a time.</span>
+        <span class="L ta">1985-இல் முதன்முதலாக உயிர்ப்பெற்ற ஒரு சிறிய 40-மெகாவாட் சோதனை உலை, நான்கு தசாப்தங்களுக்குப் பிறகு, உலகின் முதல் சாதனையை நிகழ்த்தியுள்ளது. இது அதிர்ஷ்டம் அல்ல. இது பொறுமையும், IGCAR மற்றும் BARC விஞ்ஞானிகள், பொறியாளர்களின் அமைதியான, விடாமுயற்சியான திறமையும். ஹோமி பாபா 1950-களில் மூன்று-கட்டப் பாதையை வரைந்தார்; இந்தத் தலைமுறை இன்னும் அதில், ஒவ்வொரு கவனமான அடியாக, நடந்துகொண்டிருக்கிறது.</span>
+      </p>
+      <div class="pill b-pink" style="transform:rotate(-1deg);margin-top:18px;"><span class="L en">Patience is a technology too ⚛️</span><span class="L ta">பொறுமையும் ஒரு தொழில்நுட்பமே ⚛️</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer id="footer">
+  <div class="wrap center" style="z-index:1;">
+    <h2 style="color:var(--yellow);"><span class="L en">Powered by curiosity (and one water drop) 💧</span><span class="L ta">ஆர்வத்தால் (மற்றும் ஒரு நீர்த்துளியால்) இயங்குகிறது 💧</span></h2>
+    <div id="footShare" class="row mt2"></div>
+    <div class="row mt4" style="gap:20px;">
+      <a href="https://haripravin.medium.com" target="_blank" rel="noopener" aria-label="Medium"><svg class="soc" viewBox="0 0 24 24"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg></a>
+      <a href="https://www.linkedin.com/in/haripravin/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="soc" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+      <a href="https://www.facebook.com/hariij" target="_blank" rel="noopener" aria-label="Facebook"><svg class="soc" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg></a>
+    </div>
+    <div class="mt4" style="display:flex;flex-direction:column;align-items:center;">
+      <p style="font-size:.72rem;font-weight:900;color:var(--yellow);letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px;"><span class="L en">Curious Minds Reached</span><span class="L ta">எட்டிய ஆர்வமிக்க மனங்கள்</span></p>
+      <div style="background:#fff;border:4px solid var(--pink);border-radius:12px;overflow:hidden;transform:rotate(-1deg);"><img src="https://api.visitorbadge.io/api/visitors?path=india_magic_hydrogen&label=VIEWS&labelColor=%231E293B&countColor=%23FFA6C9" alt="Views" style="height:32px;display:block;"></div>
+    </div>
+    <div class="row mt4">
+      <span class="stamp" style="background:var(--blue);transform:rotate(-3deg);"><span class="L en">📍 Kalpakkam, TN</span><span class="L ta">📍 கல்பாக்கம், TN</span></span>
+      <span class="stamp" style="background:var(--green);transform:rotate(2deg);"><span class="L en">🏢 IGCAR + BARC</span><span class="L ta">🏢 IGCAR + BARC</span></span>
+      <span class="stamp" style="background:var(--pink);transform:rotate(-1deg);"><span class="L en">🇮🇳 Dept of Atomic Energy</span><span class="L ta">🇮🇳 அணுசக்தித் துறை</span></span>
+      <span class="stamp" style="background:var(--yellow);transform:rotate(3deg);"><span class="L en">🦁 Make in India</span><span class="L ta">🦁 மேக் இன் இந்தியா</span></span>
+    </div>
+    <p class="mt4" style="color:#cbd5e1;"><span class="L en">Curated &amp; Designed by</span><span class="L ta">உருவாக்கம் &amp; வடிவமைப்பு:</span> <a href="https://hariprav.in" class="name">Hari Pravin</a> 🎨</p>
+    <p style="font-size:.72rem;color:#94a3b8;max-width:560px;margin:12px auto 0;font-weight:600;"><span class="L en">A friendly explainer of a real news event. For official details, see the Department of Atomic Energy / PIB releases.</span><span class="L ta">ஒரு உண்மையான செய்தி நிகழ்வின் எளிய விளக்கம். அதிகாரப்பூர்வ விவரங்களுக்கு அணுசக்தித் துறை / PIB அறிக்கைகளைப் பார்க்கவும்.</span></p>
+  </div>
+  <svg id="wanderMol" style="position:absolute;width:44px;height:44px;opacity:.3;left:10%;top:20%;transition:transform 3s ease-in-out;" viewBox="0 0 60 60"><circle cx="20" cy="30" r="9" fill="#A6D4FF" stroke="#fff" stroke-width="3"/><circle cx="40" cy="30" r="9" fill="#A6D4FF" stroke="#fff" stroke-width="3"/><line x1="27" y1="30" x2="33" y2="30" stroke="#fff" stroke-width="3"/></svg>
+</footer>
+
+<!-- ============ DISCOVERY TABLE (pouch) ============ -->
+<div id="scrim"></div>
+<aside id="pouch" role="dialog" aria-label="Your discovery table">
+  <button id="pouchClose" type="button" aria-label="Close">×</button>
+  <h4><span class="L en">Your Discovery Table</span><span class="L ta">உங்கள் கண்டுபிடிப்பு அட்டவணை</span></h4>
+  <p style="font-size:.85rem;font-weight:800;color:#64748b;margin:0;"><span class="L en">Finish each game to unlock its tile. Tap any tile to jump to that game.</span><span class="L ta">ஒவ்வொரு விளையாட்டையும் முடித்து அதன் கட்டத்தைத் திறங்கள். எந்தக் கட்டத்தையும் தட்டி அந்த விளையாட்டுக்குச் செல்லுங்கள்.</span></p>
+  <button id="nameBtn" type="button"></button>
+  <div id="progWrap"><div id="progFill"></div></div>
+  <p id="progTxt"><span id="progN">0</span> / 10 <span class="L en">discovered</span><span class="L ta">கண்டறியப்பட்டது</span></p>
+  <div class="disc-grid">
+    <button class="disc-tile" data-tok="drop" data-go="g1"><span class="dt-num">1</span><svg class="dt-ico" viewBox="0 0 40 40"><path d="M20 6 C13 17 9 23 9 29 a11 11 0 0 0 22 0 C31 23 27 17 20 6 Z" fill="#A6D4FF" stroke="#1E293B" stroke-width="2.5"/></svg><span class="dt-sym">H₂O</span><span class="dt-name"><span class="L en">Water Drop</span><span class="L ta">நீர்த்துளி</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="spark" data-go="g2"><span class="dt-num">2</span><svg class="dt-ico" viewBox="0 0 40 40"><circle cx="20" cy="20" r="8" fill="#FFD4A6" stroke="#1E293B" stroke-width="2.5"/><g stroke="#C77B3A" stroke-width="2.5" stroke-linecap="round"><path d="M20 4v5M20 31v5M4 20h5M31 20h5M8 8l3 3M29 29l3 3M32 8l-3 3M11 29l-3 3"/></g></svg><span class="dt-sym">Δ</span><span class="dt-name"><span class="L en">Heat Spark</span><span class="L ta">வெப்பப் பொறி</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="loop" data-go="g3"><span class="dt-num">3</span><svg class="dt-ico" viewBox="0 0 40 40"><path d="M10 20 a10 10 0 1 1 4 8" fill="none" stroke="#D4A6FF" stroke-width="3.5" stroke-linecap="round"/><path d="M12 30 l3 -3 l3 4 Z" fill="#1E293B"/></svg><span class="dt-sym">CuCl</span><span class="dt-name"><span class="L en">The Loop</span><span class="L ta">சுழற்சி</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="shield" data-go="g4"><span class="dt-num">4</span><svg class="dt-ico" viewBox="0 0 40 40"><path d="M20 5 l12 4 v9 c0 8 -5 13 -12 16 c-7 -3 -12 -8 -12 -16 v-9 Z" fill="#FFD4A6" stroke="#1E293B" stroke-width="2.5"/></svg><span class="dt-sym">Sh</span><span class="dt-name"><span class="L en">Armour</span><span class="L ta">கவசம்</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="thermo" data-go="g5"><span class="dt-num">5</span><svg class="dt-ico" viewBox="0 0 40 40"><rect x="16" y="6" width="8" height="20" rx="4" fill="none" stroke="#1E293B" stroke-width="2.5"/><circle cx="20" cy="30" r="6" fill="#FFA6C9" stroke="#1E293B" stroke-width="2.5"/><rect x="18.5" y="14" width="3" height="14" fill="#FFA6C9"/></svg><span class="dt-sym">°C</span><span class="dt-name"><span class="L en">Thermo</span><span class="L ta">வெப்பமானி</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="rainbow" data-go="g6"><span class="dt-num">6</span><svg class="dt-ico" viewBox="0 0 40 40"><path d="M6 30 a14 14 0 0 1 28 0" fill="none" stroke="#FFA6C9" stroke-width="3"/><path d="M10 30 a10 10 0 0 1 20 0" fill="none" stroke="#FFD4A6" stroke-width="3"/><path d="M14 30 a6 6 0 0 1 12 0" fill="none" stroke="#A6FFAF" stroke-width="3"/></svg><span class="dt-sym">Rb</span><span class="dt-name"><span class="L en">Rainbow</span><span class="L ta">வானவில்</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="deliver" data-go="g8"><span class="dt-num">7</span><svg class="dt-ico" viewBox="0 0 40 40"><rect x="6" y="16" width="16" height="12" rx="1.5" fill="#A6D4FF" stroke="#1E293B" stroke-width="2.5"/><path d="M22 20 h7 l4 4 v4 h-11 Z" fill="#FFD4A6" stroke="#1E293B" stroke-width="2.5"/><circle cx="12" cy="30" r="3" fill="#1E293B"/><circle cx="28" cy="30" r="3" fill="#1E293B"/></svg><span class="dt-sym">Go</span><span class="dt-name"><span class="L en">Delivery</span><span class="L ta">வழங்கல்</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="money" data-go="econ"><span class="dt-num">8</span><svg class="dt-ico" viewBox="0 0 40 40"><rect x="7" y="12" width="18" height="22" rx="3" fill="#FFF0A6" stroke="#1E293B" stroke-width="2.5"/><rect x="15" y="7" width="18" height="22" rx="3" fill="#A6FFAF" stroke="#1E293B" stroke-width="2.5"/></svg><span class="dt-sym">Cd</span><span class="dt-name"><span class="L en">Money Cards</span><span class="L ta">பணம் அட்டை</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="coin" data-go="econ"><span class="dt-num">9</span><svg class="dt-ico" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="#FFF0A6" stroke="#1E293B" stroke-width="2.5"/><text x="20" y="26" text-anchor="middle" font-size="16" font-weight="900" fill="#C77B3A">₹</text></svg><span class="dt-sym">₹</span><span class="dt-name"><span class="L en">Cost Crash</span><span class="L ta">விலை</span></span><span class="dt-lock">🔒</span></button>
+    <button class="disc-tile" data-tok="future" data-go="g9"><span class="dt-num">10</span><svg class="dt-ico" viewBox="0 0 40 40"><path d="M20 5 c6 6 8 12 8 18 a8 8 0 0 1 -16 0 c0 -6 2 -12 8 -18 Z" fill="#D4A6FF" stroke="#1E293B" stroke-width="2.5"/><path d="M14 28 l-3 6 l6 -2 M26 28 l3 6 l-6 -2" fill="#FFD4A6" stroke="#1E293B" stroke-width="2"/></svg><span class="dt-sym">Nx</span><span class="dt-name"><span class="L en">What's Next</span><span class="L ta">அடுத்து</span></span><span class="dt-lock">🔒</span></button>
+  </div>
+  <div id="pouchDone" style="display:none;margin-top:22px;text-align:center;">
+    <p id="pouchMsgFull" style="font-weight:900;display:none;"><span class="L en">Table complete! The balloons are flying. 🎈</span><span class="L ta">அட்டவணை நிறைவு! பலூன்கள் பறக்கின்றன. 🎈</span></p>
+    <p id="pouchMsgPart" style="font-weight:900;display:none;"><span class="L en">Share your progress and challenge a friend. 🚀</span><span class="L ta">உங்கள் முன்னேற்றத்தைப் பகிர்ந்து நண்பரை அழையுங்கள். 🚀</span></p>
+    <button id="pouchShare" class="btn b-green mt1" style="font-size:.85rem;padding:9px 18px;"><span class="L en">Share card 🎉</span><span class="L ta">அட்டையைப் பகிர 🎉</span></button>
+    <button id="pouchCard" class="btn b-white mt1" style="font-size:.85rem;padding:9px 18px;"><span class="L en">Save card 🖼️</span><span class="L ta">அட்டை சேமி 🖼️</span></button>
+  </div>
+  <div id="pouchStory" class="row" style="margin-top:20px;gap:8px;">
+    <button id="storyShare" class="btn b-pink" style="font-size:.8rem;padding:8px 15px;"><span class="L en">Share story 🔗</span><span class="L ta">கதையைப் பகிர 🔗</span></button>
+    <button id="storyCopy" class="btn b-white" style="font-size:.8rem;padding:8px 15px;"><span class="L en">Copy link</span><span class="L ta">இணைப்பை நகலெடு</span></button>
+  </div>
+  <div style="display:flex;justify-content:center;margin-top:18px;">
+    <button id="pouchReset" class="btn b-white" style="font-size:.85rem;padding:9px 18px;"><span class="L en">↺ Reset everything</span><span class="L ta">↺ அனைத்தையும் மீட்டமை</span></button>
+  </div>
+</aside>
+
+<!-- completion modal -->
+<div id="bloom" class="overlay"><div class="modal">
+  <button class="x" id="bloomX" type="button" aria-label="Close">×</button>
+  <div style="font-size:3.4rem;">🎈</div>
+  <h2><span class="L en">You Did It!</span><span class="L ta">செய்து முடித்தீர்கள்!</span></h2>
+  <p class="story" style="margin:6px 0 18px;"><span class="L en">You played all ten and completed the Discovery Table. Water in, clean fuel out. 💧</span><span class="L ta">பத்தையும் விளையாடி கண்டுபிடிப்பு அட்டவணையை நிறைவு செய்தீர்கள். நீர் உள்ளே, தூய எரிபொருள் வெளியே. 💧</span></p>
+  <div class="row">
+    <button id="bloomShare" class="btn b-pink"><span class="L en">Share card 🎉</span><span class="L ta">அட்டையைப் பகிர 🎉</span></button>
+    <button id="bloomCard" class="btn b-green"><span class="L en">Save card 🖼️</span><span class="L ta">அட்டை சேமி 🖼️</span></button>
+    <button id="bloomClose" class="btn b-white"><span class="L en">Keep reading</span><span class="L ta">தொடர்ந்து படி</span></button>
+  </div>
+</div></div>
+
+<div id="toast"></div>
+<div id="confettiLayer"></div>
+<div id="balloonLayer"></div>
+<canvas id="cardCanvas" width="1200" height="1200" style="display:none;"></canvas>
+
+<script>
+(function(){
+"use strict";
+function $(id){return document.getElementById(id);}
+function isTa(){return document.body.classList.contains('lang-ta');}
+function dual(en,ta){return isTa()?ta:en;}
+var PAGE='https://hariprav.in/magic-hydrogen/';
+function pageUrl(){return isTa()?PAGE+'?lang=ta':PAGE;}
+
+/* ---------- language ---------- */
+var body=document.body,btnEn=$('btnEn'),btnTa=$('btnTa');
+function setLang(l){
+  body.classList.toggle('lang-en',l==='en');
+  body.classList.toggle('lang-ta',l==='ta');
+  if(btnEn)btnEn.classList.toggle('active',l==='en');
+  if(btnTa)btnTa.classList.toggle('active',l==='ta');
+  document.documentElement.lang=l;
+  document.querySelectorAll('.hudlabel,#supportTea .line1,#supportTea .line2').forEach(function(e){e.classList.toggle('ta',l==='ta');});
+  try{localStorage.setItem('mh-lang',l);}catch(e){}
+  document.querySelectorAll('.share-line').forEach(function(e){e.classList.toggle('ta',l==='ta');});
+  if(window.__paintName)window.__paintName();
+  try{var u=new URL(window.location);u.searchParams.set('lang',l);history.replaceState({},'',u);}catch(e){}
+}
+if(btnEn)btnEn.addEventListener('click',function(){setLang('en');});
+if(btnTa)btnTa.addEventListener('click',function(){setLang('ta');});
+try{var p=new URLSearchParams(location.search).get('lang');if(p==='ta'||p==='en')setLang(p);else{var s=localStorage.getItem('mh-lang');setLang(s==='ta'?'ta':'en');}}catch(e){setLang('en');}
+
+/* ---------- reveal ---------- */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('active');});},{threshold:0.08,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+/* ---------- chapter nav ---------- */
+var navlinks=document.querySelectorAll('#chapNav a');
+if(navlinks.length){
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){navlinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'-45% 0px -45% 0px'});
+  navlinks.forEach(function(a){var t=$(a.getAttribute('href').slice(1));if(t)cio.observe(t);});
+  navlinks.forEach(function(a){
+    var tm=null;
+    a.addEventListener('click',function(){
+      navlinks.forEach(function(o){if(o!==a)o.classList.remove('tapped');});
+      a.classList.add('tapped');clearTimeout(tm);
+      tm=setTimeout(function(){a.classList.remove('tapped');a.blur();},1500);
+    });
+  });
+  var CHAP={g1:1,g2:2,g3:3,monster:4,g5:5,g6:6,g8:7,econ:8,future:9};
+  var kc=$('kitChap');
+  var chio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&kc&&CHAP[e.target.id])kc.textContent=CHAP[e.target.id];});},{rootMargin:'-45% 0px -45% 0px'});
+  Object.keys(CHAP).forEach(function(k){var t=$(k);if(t)chio.observe(t);});
+}
+
+/* ---------- toast ---------- */
+var toastT=null;
+function toast(en,ta){var t=$('toast');t.textContent=dual(en,ta);t.classList.toggle('ta',isTa());t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('show');},2000);}
+
+/* ---------- confetti ---------- */
+var COLORS=['#FFA6C9','#A6D4FF','#A6FFAF','#FFF0A6','#D4A6FF','#FFD4A6'];
+function burst(host,n){
+  n=n||26;var r=host.getBoundingClientRect();
+  var cx=r.left+r.width/2,cy=r.top+Math.min(r.height/2,120),layer=$('confettiLayer');
+  for(var i=0;i<n;i++){(function(idx){
+    var b=document.createElement('div');b.className='cbit';var c=COLORS[idx%COLORS.length];
+    b.style.background=c;b.style.borderRadius=(Math.random()<.5?'50%':'2px');b.style.left=cx+'px';b.style.top=cy+'px';
+    layer.appendChild(b);
+    var ang=Math.random()*Math.PI*2,dist=60+Math.random()*150,dx=Math.cos(ang)*dist,dy=Math.sin(ang)*dist-40-Math.random()*80,rot=Math.random()*720-360,t0=performance.now(),dur=900+Math.random()*500;
+    function step(t){var k=(t-t0)/dur;if(k>=1){b.remove();return;}var e=1-Math.pow(1-k,2);b.style.transform='translate('+(dx*e)+'px,'+((dy*e)+(k*k*150))+'px) rotate('+(rot*k)+'deg)';b.style.opacity=(1-k);requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  })(i);}
+}
+
+/* ---------- balloons ---------- */
+function flyBalloons(n,small){
+  var layer=$('balloonLayer');if(!layer)return;
+  n=n||16;
+  var cols=['#FFA6C9','#A6D4FF','#A6FFAF','#FFF0A6','#D4A6FF','#FFD4A6','#f77fab'];
+  for(var i=0;i<n;i++){(function(idx){
+    var b=document.createElement('div');b.className='balloon'+(small?' sm':'');
+    b.style.background=cols[idx%cols.length];
+    b.style.left=(4+Math.random()*90)+'%';
+    var dur=4.6+Math.random()*2.8;
+    b.style.animationDuration=dur+'s';
+    b.style.animationDelay=(Math.random()*1.4)+'s';
+    b.style.setProperty('--sway',(Math.random()*60-30)+'px');
+    if(!small){var sc=.7+Math.random()*.6;b.style.width=(44*sc)+'px';b.style.height=(55*sc)+'px';}
+    layer.appendChild(b);
+    setTimeout(function(){b.remove();},(dur+1.6)*1000);
+  })(i);}
+}
+
+/* ---------- collection / kit ---------- */
+var TOKENS=['drop','spark','loop','shield','thermo','rainbow','deliver','money','coin','future'];
+var TOKEMO={drop:'💧',spark:'☀️',loop:'♻️',shield:'🛡️',thermo:'🌡️',rainbow:'🌈',deliver:'🚚',money:'🃏',coin:'₹',future:'🚀'};
+var got={},celebrated=false;
+try{(JSON.parse(localStorage.getItem('mh-arts')||'[]')).forEach(function(k){got[k]=1;});}catch(e){}
+try{celebrated=localStorage.getItem('mh-celebrated')==='1';}catch(e){}
+function count(){return TOKENS.filter(function(k){return got[k];}).length;}
+var kitFill=$('kitFill'),kitBadge=$('kitBadge'),progFill=$('progFill'),progN=$('progN');
+function paint(){
+  var n=count(),pct=n/TOKENS.length;
+  if(kitFill){var h=58*pct;kitFill.setAttribute('y',74-h);kitFill.setAttribute('height',h);}
+  if(kitBadge)kitBadge.textContent=n+'/'+TOKENS.length;
+  if(progFill)progFill.style.width=(pct*100)+'%';
+  if(progN)progN.textContent=n;
+  TOKENS.forEach(function(k){var el=document.querySelector('.disc-tile[data-tok="'+k+'"]');if(el)el.classList.toggle('got',!!got[k]);});
+  var pd=$('pouchDone');if(pd)pd.style.display=(n>0)?'block':'none';
+  var pf=$('pouchMsgFull'),pp=$('pouchMsgPart');
+  if(pf)pf.style.display=(n===TOKENS.length)?'block':'none';
+  if(pp)pp.style.display=(n>0&&n<TOKENS.length)?'block':'none';
+}
+function collect(k){
+  if(got[k])return;
+  got[k]=1;
+  try{localStorage.setItem('mh-arts',JSON.stringify(Object.keys(got)));}catch(e){}
+  paint();
+  var tile=document.querySelector('.disc-tile[data-tok="'+k+'"]');
+  if(tile){tile.classList.add('just');setTimeout(function(){tile.classList.remove('just');},600);}
+  if(kitBadge){kitBadge.classList.remove('pop');void kitBadge.offsetWidth;kitBadge.classList.add('pop');}
+  flyBalloons(6,true);
+  toast('+1 unlocked! Kit '+count()+'/'+TOKENS.length+' 🎉','+1 திறந்தது! தொகுப்பு '+count()+'/'+TOKENS.length+' 🎉');
+  if(count()===TOKENS.length&&!celebrated){
+    celebrated=true;try{localStorage.setItem('mh-celebrated','1');}catch(e){}
+    setTimeout(function(){flyBalloons(18);burst(document.body,44);$('bloom').classList.add('show');},650);
+  }
+}
+paint();
+
+/* ---------- pouch ---------- */
+var kitHud=$('kitHud');
+function openPouch(){$('pouch').classList.add('open');$('scrim').classList.add('show');}
+function closePouch(){$('pouch').classList.remove('open');$('scrim').classList.remove('show');}
+if(kitHud){kitHud.addEventListener('click',openPouch);kitHud.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openPouch();}});}
+$('pouchClose').addEventListener('click',closePouch);
+$('scrim').addEventListener('click',closePouch);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePouch();$('bloom').classList.remove('show');document.querySelectorAll('.hpsheet').forEach(function(s){s.classList.remove('show');});}});
+document.querySelectorAll('.disc-tile').forEach(function(t){
+  t.addEventListener('click',function(){
+    var go=t.getAttribute('data-go');var el=$(go);
+    closePouch();
+    if(el)setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'center'});},260);
+  });
+});
+
+/* ---------- inline confirm ---------- */
+function hpConfirm(msg,onYes){
+  var m=$('confirmM');
+  if(!m){
+    m=document.createElement('div');m.id='confirmM';m.className='overlay';
+    m.innerHTML='<div class="modal" style="max-width:340px"><button class="x" id="cfX" type="button">×</button><p id="cfMsg" class="story" style="margin:.4rem 0 1.2rem"></p><div class="row"><button class="btn b-pink" id="cfYes" type="button"></button><button class="btn b-white" id="cfNo" type="button"></button></div></div>';
+    document.body.appendChild(m);
+    m.addEventListener('click',function(e){if(e.target===m)m.classList.remove('show');});
+    $('cfNo').addEventListener('click',function(){m.classList.remove('show');});
+    $('cfX').addEventListener('click',function(){m.classList.remove('show');});
+  }
+  $('cfMsg').textContent=msg;
+  $('cfYes').innerHTML=dual('Yes, reset','ஆம், மீட்டமை');
+  $('cfNo').innerHTML=dual('Cancel','வேண்டாம்');
+  var yes=$('cfYes'),clone=yes.cloneNode(true);yes.parentNode.replaceChild(clone,yes);
+  clone.addEventListener('click',function(){m.classList.remove('show');onYes();});
+  m.classList.add('show');
+}
+$('pouchReset').addEventListener('click',function(){
+  hpConfirm(dual('Reset all games and empty your kit?','அனைத்து விளையாட்டுகளையும் மீட்டமைத்து தொகுப்பைக் காலி செய்யவா?'),function(){
+    try{localStorage.removeItem('mh-arts');localStorage.removeItem('mh-celebrated');}catch(e){}
+    location.reload();
+  });
+});
+
+/* ---------- GAME 1: split ---------- */
+(function(){
+  var heat=0,done=false,btn=$('g1btn'),reset=$('g1reset'),bar=$('g1heat'),mol=$('g1mol'),out=$('g1out'),note=$('g1note');
+  function sn(en,ta){note.innerHTML='<span class="L en">'+en+'</span><span class="L ta">'+ta+'</span>';}
+  var loopHtml='<g class="floaty"><circle cx="100" cy="86" r="24" fill="#A6FFAF" stroke="#1E293B" stroke-width="5"/><text x="100" y="92" text-anchor="middle" font-size="12" font-weight="900" fill="#1E293B">H₂</text></g><g class="floaty2"><circle cx="166" cy="92" r="18" fill="#FFA6C9" stroke="#1E293B" stroke-width="5"/><text x="166" y="97" text-anchor="middle" font-size="10" font-weight="900" fill="#1E293B">O₂</text></g>';
+  btn.addEventListener('click',function(){
+    if(done)return;
+    heat=Math.min(100,heat+25);bar.setAttribute('width',220*heat/100);
+    mol.style.transition='transform .15s';mol.style.transform='rotate('+(Math.random()*10-5)+'deg)';
+    if(heat>=100){
+      done=true;mol.style.transition='opacity .4s';mol.style.opacity='0';
+      out.style.opacity='1';out.innerHTML=loopHtml;
+      sn('Snap! The drop split into hydrogen (H₂) and oxygen (O₂). We keep the H₂ as fuel.','டமால்! துளி ஹைட்ரஜன் (H₂), ஆக்சிஜன் (O₂) என பிரிந்தது. H₂-ஐ எரிபொருளாக வைக்கிறோம்.');
+      reset.style.display='inline-block';btn.style.display='none';collect('drop');
+    }else sn('Hotter… keep going!','இன்னும் சூடு… தொடருங்கள்!');
+  });
+  reset.addEventListener('click',function(){heat=0;done=false;bar.setAttribute('width',0);out.style.opacity='0';out.innerHTML='';mol.style.transition='opacity .3s';mol.style.opacity='1';mol.style.transform='rotate(0)';reset.style.display='none';btn.style.display='inline-block';sn('Tap "Add Heat" a few times…','"வெப்பம் சேர்" சிலமுறை அழுத்துங்கள்…');});
+})();
+
+/* ---------- GAME 2: race ---------- */
+(function(){
+  var btn=$('g2btn'),oldc=$('g2old'),newc=$('g2new'),note=$('g2note'),running=false;
+  function sn(en,ta){note.innerHTML='<span class="L en">'+en+'</span><span class="L ta">'+ta+'</span>';}
+  btn.addEventListener('click',function(){
+    if(running)return;running=true;btn.disabled=true;oldc.style.left='2%';newc.style.left='2%';
+    var op=2,t0=performance.now();
+    function frame(t){
+      var el=(t-t0)/1000,np=Math.min(90,2+el*44);
+      if(op<40)op=Math.min(40,2+el*40);else if(el>1.2)op=Math.min(90,40+(el-1.2)*30);
+      oldc.style.left=op+'%';newc.style.left=np+'%';
+      if(np>=90){sn('The direct-heat car wins! Skipping the "make electricity" step saves energy.','நேரடி-வெப்பக் கார் வெற்றி! "மின்சாரம் தயாரி" படியைத் தவிர்ப்பது ஆற்றலை மிச்சப்படுத்துகிறது.');collect('spark');running=false;btn.disabled=false;return;}
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  });
+})();
+
+/* ---------- GAME 3: loop ---------- */
+(function(){
+  var expect=1,laps=0,svg=$('g3svg'),out=$('g3out'),note=$('g3note'),reset=$('g3reset'),lapsEl=$('g3laps');
+  function sn(en,ta){note.innerHTML='<span class="L en">'+en+'</span><span class="L ta">'+ta+'</span>';}
+  function bubble(x,y,label,color){var g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','bubble-up');g.innerHTML='<circle cx="'+x+'" cy="'+y+'" r="15" fill="'+color+'" stroke="#1E293B" stroke-width="4"/><text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" font-size="10" font-weight="900" fill="#1E293B">'+label+'</text>';out.appendChild(g);setTimeout(function(){if(g.parentNode)g.parentNode.removeChild(g);},1600);}
+  function hint(n){svg.querySelectorAll('.loop-station').forEach(function(s){s.classList.toggle('next',+s.getAttribute('data-step')===n);});}
+  svg.querySelectorAll('.loop-station').forEach(function(st){
+    st.addEventListener('click',function(){
+      var step=+st.getAttribute('data-step');
+      if(step!==expect){sn('Not yet, tap station '+expect+' next.','இன்னும் இல்லை, அடுத்து நிலையம் '+expect+'-ஐத் தட்டுங்கள்.');st.style.transform='scale(.9)';setTimeout(function(){st.style.transform='scale(1)';},120);return;}
+      st.style.transform='scale(1.12)';setTimeout(function(){st.style.transform='scale(1)';},150);
+      if(step===1)sn('Water joins the loop… now the oxygen station.','நீர் சுழற்சியில் சேர்ந்தது… இப்போது ஆக்சிஜன் நிலையம்.');
+      if(step===2){bubble(240,120,'O₂','#FFA6C9');sn('Oxygen bubbles out! Next, the hydrogen station.','ஆக்சிஜன் வெளிவந்தது! அடுத்து, ஹைட்ரஜன் நிலையம்.');}
+      if(step===3){bubble(150,210,'H₂','#A6FFAF');sn('Hydrogen out! Last step returns the helpers.','ஹைட்ரஜன் வெளிவந்தது! கடைசி படி உதவியாளர்களைத் திருப்பும்.');}
+      if(step===4){laps++;lapsEl.textContent=laps;reset.style.display='inline-block';sn('Loop complete! Copper & chlorine came back untouched, ready again. ♻️','சுழற்சி முடிந்தது! தாமிரமும் குளோரினும் மாறாமல் திரும்பின, மீண்டும் தயார். ♻️');expect=1;hint(1);collect('loop');return;}
+      expect=step+1;hint(expect);
+    });
+  });
+  reset.addEventListener('click',function(){laps=0;lapsEl.textContent=0;expect=1;hint(1);reset.style.display='none';sn('Tap station 1 to begin the loop.','சுழற்சியைத் தொடங்க நிலையம் 1-ஐத் தட்டுங்கள்.');});
+})();
+
+/* ---------- GAME 4: cage the monster ---------- */
+(function(){
+  var note=$('g4note'),mon=$('g4monster'),choices=$('g4choices'),reset=$('g4reset'),done=false;
+  var monHTML=mon.innerHTML;
+  function sn(en,ta){note.innerHTML='<span class="L en">'+en+'</span><span class="L ta">'+ta+'</span>';}
+  reset.addEventListener('click',function(){
+    done=false;mon.innerHTML=monHTML;reset.style.display='none';
+    choices.querySelectorAll('.mono-choice').forEach(function(x){x.disabled=false;x.className='btn b-white mono-choice';});
+    sn('Which material can cage hot chlorine?','சூடான குளோரினை எந்தப் பொருள் அடைக்க முடியும்?');
+  });
+  choices.querySelectorAll('.mono-choice').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(done)return;
+      if(b.getAttribute('data-ok')==='1'){
+        done=true;
+        mon.innerHTML='<circle cx="130" cy="60" r="20" fill="#A6FFAF" stroke="#1E293B" stroke-width="4"/><circle cx="123" cy="58" r="3" fill="#1E293B"/><circle cx="137" cy="58" r="3" fill="#1E293B"/><path d="M122 66 q8 5 16 0" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>';
+        b.className='btn b-green mono-choice';
+        sn('Caged! Glass-lined, specially-alloyed pipes hold the hot chlorine. Years of research in one choice. 🛡️','அடைபட்டது! கண்ணாடிப்பூச்சு, சிறப்புக் கலவைக் குழாய்கள் சூடான குளோரினைத் தாங்குகின்றன. பல ஆண்டு ஆராய்ச்சி ஒரே தேர்வில். 🛡️');
+        choices.querySelectorAll('.mono-choice').forEach(function(x){x.disabled=true;});
+        reset.style.display='inline-block';collect('shield');
+      }else{
+        b.classList.add('shake');setTimeout(function(){b.classList.remove('shake');},400);
+        var svg=$('g4svg');svg.classList.add('shake');setTimeout(function(){svg.classList.remove('shake');},400);
+        sn('Corroded! Hot chlorine ate right through that. Try a tougher material.','அரிக்கப்பட்டது! சூடான குளோரின் அதை அரித்துவிட்டது. இன்னும் வலிமையான பொருளை முயலுங்கள்.');
+      }
+    });
+  });
+})();
+
+/* ---------- GAME 5: goldilocks ---------- */
+(function(){
+  var rng=$('g5range'),temp=$('g5temp'),note=$('g5note'),fbtr=$('g5fbtr'),cucl=$('g5cucl');
+  function sn(en,ta){note.innerHTML='<span class="L en">'+en+'</span><span class="L ta">'+ta+'</span>';}
+  rng.addEventListener('input',function(){
+    var v=+rng.value;temp.textContent=v;
+    fbtr.style.opacity=(v>=480&&v<=560)?'1':'.4';cucl.style.opacity=(v<=540)?'1':'.4';
+    if(v>=500&&v<=540){sn('✅ Just right! FBTR (~520°C) meets Cu–Cl (≤530°C). A near-perfect match.','✅ சரியாக! FBTR (~520°C) மற்றும் Cu–Cl (≤530°C) சந்திக்கின்றன. கிட்டத்தட்ட சரியான பொருத்தம்.');collect('thermo');}
+    else if(v>700)sn('Too hot, that\'s what rival cycles need. Cu–Cl is cooler and easier.','மிகச் சூடு, போட்டி முறைகளுக்கு அது தேவை. Cu–Cl குளிர்ந்ததும் எளிதானதும்.');
+    else if(v<400)sn('A little more heat needed to split water this way.','இப்படி நீரைப் பிரிக்க இன்னும் கொஞ்சம் வெப்பம் தேவை.');
+    else sn('Getting warm… aim for the green zone.','சூடாகிறது… பச்சை மண்டலத்தை நோக்குங்கள்.');
+  });
+})();
+
+/* ---------- GAME 6: rainbow ---------- */
+(function(){
+  var grid=$('g6grid'),note=$('g6note'),total=grid.querySelectorAll('.flip').length;
+  grid.querySelectorAll('.flip').forEach(function(c){
+    c.addEventListener('click',function(){
+      c.classList.toggle('flipped');
+      if(grid.querySelectorAll('.flip.flipped').length>=total){note.innerHTML='<span class="L en">See it? India\'s way is clean like green, but uses heat, not electricity.</span><span class="L ta">பார்த்தீர்களா? இந்திய முறை பசுமையைப் போலத் தூய்மை, ஆனால் மின்சாரம் அல்ல, வெப்பம்.</span>';collect('rainbow');}
+    });
+  });
+})();
+
+/* ---------- ECONOMICS: flip + count up ---------- */
+(function(){
+  function countUp(el){
+    if(el.dataset.done)return;
+    var m=el.textContent.trim().match(/^([^\d]*)(\d+)(.*)$/);
+    if(!m){el.dataset.done='1';return;}
+    var pre=m[1],target=+m[2],suf=m[3],t0=performance.now(),dur=850;
+    (function step(t){var k=Math.min(1,(t-t0)/dur),v=Math.round(target*(1-Math.pow(1-k,3)));el.textContent=pre+v+suf;if(k<1)requestAnimationFrame(step);else{el.textContent=pre+target+suf;el.dataset.done='1';}})(performance.now());
+  }
+  var eg=$('ecoGrid'),ecs=document.querySelectorAll('.flip.eco');
+  ecs.forEach(function(c){
+    c.addEventListener('click',function(){
+      c.classList.toggle('flipped');
+      if(c.classList.contains('flipped'))c.querySelectorAll('.eco-num').forEach(countUp);
+      if(eg&&eg.querySelectorAll('.flip.eco.flipped').length>=ecs.length)collect('money');
+    });
+  });
+})();
+
+/* ---------- GAME 7: cost crash ---------- */
+(function(){
+  var price=350,btn=$('g7btn'),reset=$('g7reset'),bar=$('g7bar'),pEl=$('g7price'),note=$('g7note'),done=false;
+  function render(){pEl.textContent=price;bar.style.height=(40+(price-100)/250*120)+'px';}
+  function sn(en,ta){note.innerHTML='<span class="L en">'+en+'</span><span class="L ta">'+ta+'</span>';}
+  render();
+  btn.addEventListener('click',function(){
+    if(done)return;
+    price=Math.max(100,price-(22+Math.floor(Math.random()*14)));render();
+    if(price<=100){done=true;btn.style.display='none';reset.style.display='inline-block';bar.style.background='linear-gradient(#A6FFAF,#7fe08a)';sn('₹100 reached, the Holy Grail! Cheap, clean hydrogen changes everything. 💰','₹100 எட்டப்பட்டது, இலக்கு! மலிவான, தூய ஹைட்ரஜன் எல்லாவற்றையும் மாற்றும். 💰');collect('coin');}
+    else sn('Cost falling… ₹'+price+'/kg. Keep innovating!','விலை குறைகிறது… ₹'+price+'/கிலோ. புதுமை தொடரட்டும்!');
+  });
+  reset.addEventListener('click',function(){price=350;done=false;render();bar.style.background='linear-gradient(#FFA6C9,#f77fab)';reset.style.display='none';btn.style.display='inline-block';sn('Keep tapping to bring the cost down.','விலையைக் குறைக்கத் தொடர்ந்து தட்டுங்கள்.');});
+})();
+
+/* ---------- GAME 8: deliver ---------- */
+(function(){
+  var grid=$('g8grid'),note=$('g8note'),total=grid.querySelectorAll('.factory').length;
+  function sn(){var d=grid.querySelectorAll('.factory.done').length;note.innerHTML='<span class="L en">Delivered: '+d+' of '+total+'.</span><span class="L ta">வழங்கியது: '+total+'-ல் '+d+'.</span>';}
+  grid.querySelectorAll('.factory').forEach(function(f){
+    f.addEventListener('click',function(){
+      if(f.classList.contains('done'))return;
+      f.classList.add('done');burst(f,10);sn();
+      if(grid.querySelectorAll('.factory.done').length>=total){note.innerHTML='<span class="L en">All delivered! These hard-to-clean giants are where hydrogen matters most.</span><span class="L ta">அனைத்தும் வழங்கப்பட்டன! இந்தப் பெரும் தொழில்களில்தான் ஹைட்ரஜன் மிக முக்கியம்.</span>';collect('deliver');}
+    });
+  });
+})();
+
+/* ---------- GAME 9: pick the next reactor ---------- */
+(function(){
+  var note=$('g9note'),choices=$('g9choices'),stage=$('g9stage'),reset=$('g9reset'),done=false;
+  if(!choices)return;
+  function sn(en,ta){note.innerHTML='<span class="L en">'+en+'</span><span class="L ta">'+ta+'</span>';}
+  choices.querySelectorAll('.mono-choice').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(done)return;
+      if(b.getAttribute('data-ok')==='1'){
+        done=true;b.className='btn b-green mono-choice';
+        choices.querySelectorAll('.mono-choice').forEach(function(x){x.disabled=true;});
+        sn('Building…','கட்டுகிறது…');
+        stage.classList.add('built');
+        setTimeout(function(){
+          sn('Built! A 5 MWt HTGR at Vizag: steady, high-temperature heat, made for hydrogen. 🚀','கட்டி முடிந்தது! விசாகப்பட்டினத்தில் 5 MWt HTGR: நிலையான, உயர்-வெப்பநிலை வெப்பம், ஹைட்ரஜனுக்காகவே. 🚀');
+          burst(stage,18);reset.style.display='inline-block';collect('future');
+        },1900);
+      }else{
+        b.classList.add('shake');setTimeout(function(){b.classList.remove('shake');},400);
+        sn('Not quite, that gives electricity or smoke, not clean high-temperature heat.','சரியல்ல, அது மின்சாரம் அல்லது புகையைத் தரும், தூய உயர்-வெப்பநிலை வெப்பத்தை அல்ல.');
+      }
+    });
+  });
+  reset.addEventListener('click',function(){
+    done=false;stage.classList.remove('built');reset.style.display='none';
+    choices.querySelectorAll('.mono-choice').forEach(function(x){x.disabled=false;x.className='btn b-white mono-choice';});
+    sn('Choose the reactor that makes heat for hydrogen.','ஹைட்ரஜனுக்கு வெப்பம் தரும் உலையைத் தேர்ந்தெடுங்கள்.');
+  });
+})();
+
+/* ---------- timeline ---------- */
+window.toggleTL=function(el){var c=el.querySelector('.tlc'),b=el.querySelector('.tlb');if(c.style.display==='none'||!c.style.display){c.style.display='block';b.textContent='▴';}else{c.style.display='none';b.textContent='▾';}};
+
+/* ---------- name ---------- */
+function getName(){try{return localStorage.getItem('mh-name')||'';}catch(e){return '';}}
+function paintName(){var b=$('nameBtn');if(!b)return;var n=getName();b.innerHTML=n?('\u270e '+n):dual('\u270e Add your name','\u270e உங்கள் பெயரைச் சேர்க்க');}
+var nameM=null,nameCb=null;
+function openNameModal(cb){
+  nameCb=cb||null;
+  if(!nameM){
+    nameM=document.createElement('div');nameM.className='hpsheet';nameM.id='nameM';
+    nameM.innerHTML='<div class="inner"><button class="x" id="nmX" type="button">×</button>'
+      +'<h5>'+dual('Your name','உங்கள் பெயர்')+'</h5>'
+      +'<p class="tip" style="margin-top:0">'+dual('We\'ll print it on your share card. Stays on this device.','உங்கள் பகிர்வு அட்டையில் அச்சிடப்படும். இந்தச் சாதனத்திலேயே இருக்கும்.')+'</p>'
+      +'<input id="nmIn" maxlength="24" style="width:100%;padding:.6rem .8rem;border:3px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);font-family:inherit;font-weight:800;font-size:1rem;text-align:center">'
+      +'<button class="btn b-pink" id="nmSave" type="button" style="margin-top:.8rem">'+dual('Save','சேமி')+'</button>'
+      +'<button class="btn b-white" id="nmSkip" type="button">'+dual('Skip','தவிர்')+'</button></div>';
+    document.body.appendChild(nameM);
+    function close(){nameM.classList.remove('show');}
+    $('nmX').addEventListener('click',close);
+    nameM.addEventListener('click',function(e){if(e.target===nameM)close();});
+    $('nmSave').addEventListener('click',function(){
+      var v=$('nmIn').value.trim();
+      try{if(v)localStorage.setItem('mh-name',v);else localStorage.removeItem('mh-name');}catch(e){}
+      paintName();close();if(nameCb){var c=nameCb;nameCb=null;c();}
+    });
+    $('nmSkip').addEventListener('click',function(){close();if(nameCb){var c=nameCb;nameCb=null;c();}});
+  }
+  $('nmIn').value=getName();
+  nameM.classList.add('show');
+  setTimeout(function(){$('nmIn').focus();},60);
+}
+function ensureName(cb){if(getName())cb();else openNameModal(cb);}
+paintName();window.__paintName=paintName;
+var nb=$('nameBtn');if(nb)nb.addEventListener('click',function(){openNameModal(null);});
+
+/* ---------- share ---------- */
+function shareText(){return dual('India built the world\'s first hydrogen plant powered by nuclear HEAT, not electricity. Play this interactive story:','அணு வெப்பத்தால் இயங்கும் உலகின் முதல் ஹைட்ரஜன் ஆலையை இந்தியா உருவாக்கியது. இந்த ஊடாடும் கதையை விளையாடுங்கள்:');}
+function achieveText(){
+  var n=getName(),c=count(),t=TOKENS.length,full=(c===t);
+  var who=n||'I', verb=n?'has collected':'have collected';
+  var en=who+' '+verb+' '+c+' of '+t+" discoveries in India's Magic Hydrogen"
+    +(full?'. The full Discovery Table! ':'. ')
+    +"India built the world's first hydrogen plant run on nuclear HEAT, not electricity. "
+    +'Play the 10 games and see how many you can collect:';
+  var taWho=n?(n+' '):'நான் ';
+  var taVerb=n?'சேகரித்துள்ளார்':'சேகரித்துள்ளேன்';
+  var taNoun=(c===1)?'கண்டுபிடிப்பைச்':'கண்டுபிடிப்புகளைச்';
+  var ta=taWho+'இந்தியாவின் மேஜிக் ஹைட்ரஜனில் '+t+'-ல் '+c+' '+taNoun+' '+taVerb
+    +(full?'. முழு கண்டுபிடிப்பு அட்டவணையும் நிறைவு! ':'. ')
+    +'அணு வெப்பத்தால் இயங்கும் உலகின் முதல் ஹைட்ரஜன் ஆலையை இந்தியா உருவாக்கியது. '
+    +'10 விளையாட்டுகளை விளையாடி எத்தனை சேகரிக்க முடியும் எனப் பாருங்கள்:';
+  return dual(en,ta);}
+function lineText(k){
+  if(k==='kural')return dual('"Without water, the world cannot go on." Valluvar meant water as life. At Kalpakkam it becomes fuel:','"நீர் இன்றி உலகம் இல்லை." வள்ளுவர் நீரை உயிராகக் கண்டார். கல்பாக்கத்தில் அது எரிபொருள் ஆகிறது:');
+  if(k==='monster')return dual('Hot chlorine at 500°C eats normal steel like acid eats paper. India had to invent the cage first:','500°C சூடான குளோரின் எஃகை அமிலம்போல் அரிக்கும். இந்தியா முதலில் கூண்டைக் கண்டுபிடிக்க வேண்டியிருந்தது:');
+  if(k==='future')return dual('Kalpakkam borrowed spare heat. Vizag would be India\'s first reactor built only to make clean fuel:','கல்பாக்கம் மிச்ச வெப்பத்தைக் கடன் வாங்கியது. விசாகப்பட்டினம், தூய எரிபொருளுக்கே கட்டப்படும் இந்தியாவின் முதல் உலை:');
+  return shareText();
+}
+var smenu=null;
+function shareMenu(text,url){
+  if(!smenu){
+    smenu=document.createElement('div');smenu.className='hpsheet';smenu.id='shareM';
+    smenu.innerHTML='<div class="inner"><button class="x" id="smX" type="button">×</button>'
+      +'<h5>'+dual('Share via','இதன் வழியாகப் பகிர')+'</h5>'
+      +'<a class="btn b-green" id="smWa" target="_blank" rel="noopener">WhatsApp</a>'
+      +'<button class="btn b-white" id="smCopy" type="button">'+dual('Copy link','இணைப்பை நகலெடுக்க')+'</button></div>';
+    document.body.appendChild(smenu);
+    $('smX').addEventListener('click',function(){smenu.classList.remove('show');});
+    smenu.addEventListener('click',function(e){if(e.target===smenu)smenu.classList.remove('show');});
+  }
+  $('smWa').href='https://wa.me/?text='+encodeURIComponent(text)+'%20'+encodeURIComponent(url);
+  $('smCopy').onclick=function(){
+    if(navigator.clipboard)navigator.clipboard.writeText(text+' '+url).then(function(){toast('Link copied','இணைப்பு நகலெடுக்கப்பட்டது');smenu.classList.remove('show');});
+  };
+  smenu.classList.add('show');
+}
+function doShare(text){
+  var url=pageUrl(),touch=window.matchMedia&&matchMedia('(pointer: coarse)').matches;
+  if(navigator.share&&touch)navigator.share({title:document.title,text:text,url:url}).catch(function(){});
+  else shareMenu(text,url);
+}
+document.querySelectorAll('.share-line').forEach(function(b){
+  b.addEventListener('click',function(){doShare(lineText(b.getAttribute('data-share')));});
+});
+(function(){
+  var ss=$('storyShare'),sc=$('storyCopy');
+  if(ss)ss.addEventListener('click',function(){doShare(shareText());});
+  if(sc)sc.addEventListener('click',function(){
+    if(navigator.clipboard)navigator.clipboard.writeText(pageUrl()).then(function(){toast('Link copied','இணைப்பு நகலெடுக்கப்பட்டது');});
+  });
+})();
+(function(){
+  var row=$('footShare');if(!row)return;
+  var b1=document.createElement('button');b1.className='btn b-pink';b1.style.fontSize='.9rem';
+  b1.innerHTML='<span class="L en">Share this 🔗</span><span class="L ta">பகிர 🔗</span>';
+  b1.addEventListener('click',function(){doShare(shareText());});
+  var b2=document.createElement('button');b2.className='btn b-white';b2.style.fontSize='.9rem';
+  b2.innerHTML='<span class="L en">Copy link</span><span class="L ta">இணைப்பை நகலெடுக்க</span>';
+  b2.addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText(pageUrl()).then(function(){toast('Link copied','இணைப்பு நகலெடுக்கப்பட்டது');});});
+  row.appendChild(b1);row.appendChild(b2);
+})();
+
+/* ---------- share card ---------- */
+function drawCard(){
+  var cv=$('cardCanvas'),x=cv.getContext('2d'),ta=isTa(),name=getName();
+  x.fillStyle='#FFFBF0';x.fillRect(0,0,1200,1200);
+  x.fillStyle='#e2e8f0';for(var gy=40;gy<1200;gy+=60)for(var gx=40;gx<1200;gx+=60){x.beginPath();x.arc(gx,gy,3,0,7);x.fill();}
+  x.strokeStyle='#1E293B';x.lineWidth=14;x.strokeRect(50,50,1100,1100);
+  x.textAlign='center';x.fillStyle='#1E293B';x.font='900 84px Nunito,sans-serif';
+  x.fillText(ta?'இந்தியாவின் மேஜிக்':"India's Magic",600,220);
+  x.fillStyle='#C77B3A';x.fillText(ta?'ஹைட்ரஜன்':'Hydrogen',600,320);
+  var c=count(),t=TOKENS.length,full=(c===t);
+  if(name){x.fillStyle='#1E293B';x.font='900 52px Nunito,sans-serif';x.fillText(name,600,410);
+    x.font='800 36px Nunito,sans-serif';x.fillStyle='#475569';
+    x.fillText(full?(ta?'கண்டுபிடிப்பு அட்டவணையை நிறைவு செய்தார்':'completed the Discovery Table')
+                   :(ta?(t+'-ல் '+c+' சேகரித்துள்ளார்'):('collected '+c+' of '+t)),600,460);}
+  else{x.font='800 44px Nunito,sans-serif';x.fillStyle='#1E293B';
+    x.fillText(full?(ta?'கண்டுபிடிப்பு அட்டவணை நிறைவு!':'Discovery Table Complete!')
+                   :(ta?(t+'-ல் '+c+' சேகரிக்கப்பட்டது'):('Collected '+c+' of '+t)),600,440);}
+  x.font='128px sans-serif';x.fillText(full?'🎈':'💧',600,620);
+  // honest token row: earned bright, unearned faded
+  x.font='60px sans-serif';
+  for(var r=0;r<2;r++){
+    for(var i=0;i<5;i++){
+      var k=TOKENS[r*5+i];
+      x.globalAlpha=got[k]?1:0.22;
+      x.fillText(TOKEMO[k],420+i*90,730+r*84);
+    }
+  }
+  x.globalAlpha=1;
+  x.fillStyle='#A6FFAF';x.strokeStyle='#1E293B';x.lineWidth=8;
+  (function(){var w=240,hh=104,r=52,l=600-w/2,tp=970-hh/2,t=tp;
+    x.beginPath();x.moveTo(l+r,t);x.lineTo(l+w-r,t);x.arcTo(l+w,t,l+w,t+r,r);
+    x.lineTo(l+w,t+hh-r);x.arcTo(l+w,t+hh,l+w-r,t+hh,r);x.lineTo(l+r,t+hh);
+    x.arcTo(l,t+hh,l,t+hh-r,r);x.lineTo(l,t+r);x.arcTo(l,t,l+r,t,r);x.closePath();x.fill();x.stroke();})();
+  x.fillStyle='#1E293B';x.font='900 56px Nunito,sans-serif';x.fillText(c+'/'+t,600,990);
+  x.font='900 34px Nunito,sans-serif';x.fillStyle='#C77B3A';
+  x.fillText(ta?'உங்களால் 10-ஐயும் சேகரிக்க முடியுமா?':'Can you collect all 10?',600,1068);
+  x.font='800 32px Nunito,sans-serif';x.fillStyle='#1E293B';
+  x.fillText('hariprav.in/magic-hydrogen',600,1114);
+}
+function cardBlob(cb){drawCard();try{$('cardCanvas').toBlob(cb);}catch(e){cb(null);}}
+function downloadBlob(blob){
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='magic-hydrogen-card.png';
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+/* Save card: download the PNG. Nothing else. */
+function saveCard(){
+  ensureName(function(){
+    cardBlob(function(blob){
+      if(!blob){toast('Could not save card','சேமிக்க முடியவில்லை');return;}
+      downloadBlob(blob);toast('Card saved 🖼️','அட்டை சேமிக்கப்பட்டது 🖼️');
+    });
+  });
+}
+/* Share card: native share with the image if possible, otherwise the link menu. Never both. */
+var sharing=false;
+function shareCard(){
+  if(sharing)return; sharing=true;
+  ensureName(function(){
+    var txt=achieveText(),url=pageUrl();
+    cardBlob(function(blob){
+      var f=null;
+      if(blob&&window.File){try{f=new File([blob],'magic-hydrogen-card.png',{type:'image/png'});}catch(e){f=null;}}
+      if(f&&navigator.canShare&&navigator.canShare({files:[f]})&&navigator.share){
+        navigator.share({files:[f],text:txt+' '+url})
+          .catch(function(){})
+          .then(function(){sharing=false;});
+        return;
+      }
+      shareMenu(txt,url);
+      sharing=false;
+    });
+  });
+}
+['bloomShare','pouchShare'].forEach(function(id){var b=$(id);if(b)b.addEventListener('click',shareCard);});
+['bloomCard','pouchCard'].forEach(function(id){var b=$(id);if(b)b.addEventListener('click',saveCard);});
+$('bloomClose').addEventListener('click',function(){$('bloom').classList.remove('show');});
+$('bloomX').addEventListener('click',function(){$('bloom').classList.remove('show');});
+$('bloom').addEventListener('click',function(e){if(e.target===$('bloom'))$('bloom').classList.remove('show');});
+
+/* ---------- tea / UPI ---------- */
+var teaM=null;
+function openTea(){
+  if(!teaM){
+    teaM=document.createElement('div');teaM.className='hpsheet';teaM.id='teaM';
+    document.body.appendChild(teaM);
+    teaM.addEventListener('click',function(e){if(e.target===teaM)teaM.classList.remove('show');});
+  }
+  {
+    teaM.innerHTML='<div class="inner"><button class="x" id="teaX" type="button">×</button>'
+      +'<h5>'+dual('Buy me a tea ☕','ஒரு தேநீர் ☕')+'</h5>'
+      +'<p class="tip" style="margin-top:0">'+dual('One tea ₹25 · two ₹50 · twenty ₹500 · two hundred ₹5000. However many teas you feel this deserves 😄','ஒரு டீ ₹25 · இரண்டு ₹50 · இருபது ₹500 · இருநூறு ₹5000. இதற்கு எத்தனை டீ தகுதி என்று நீங்களே முடிவு செய்யுங்கள் 😄')+'</p>'
+      +'<img class="qr" src="images/upi-qr.jpeg" alt="UPI QR code for Hari Pravin" loading="lazy">'
+      +'<div><span class="upiid" id="upiId">hariij@okhdfcbank</span></div>'
+      +'<button class="btn b-white" id="upiCopy" type="button" style="font-size:.8rem;padding:7px 16px">'+dual('Copy UPI ID','UPI ஐடியை நகலெடுக்க')+'</button>'
+      +'<p class="tip">'+dual('Scan with any UPI app. Reading on this phone? Long-press the QR to save it, then use "Scan from gallery" inside GPay or any UPI app.','எந்த UPI ஆப்பிலும் ஸ்கேன் செய்யலாம். இதே போனில் படிக்கிறீர்களா? QR-ஐ நீண்ட அழுத்திச் சேமித்து, GPay அல்லது எந்த UPI ஆப்பிலும் "கேலரியிலிருந்து ஸ்கேன்" மூலம் தேர்வு செய்யுங்கள்.')+'</p>'
+      +'<a href="https://www.chai4.me/hari" target="_blank" rel="noopener" style="color:var(--teal);font-size:.85rem;font-weight:900">'+dual('or pay online via chai4.me/hari →','அல்லது chai4.me/hari வழியாக →')+'</a></div>';
+    $('teaX').addEventListener('click',function(){teaM.classList.remove('show');});
+    $('upiCopy').addEventListener('click',function(){
+      if(navigator.clipboard)navigator.clipboard.writeText('hariij@okhdfcbank').then(function(){toast('UPI ID copied','UPI ஐடி நகலெடுக்கப்பட்டது');});
+    });
+  }
+  teaM.classList.toggle('ta',isTa());teaM.classList.add('show');
+}
+var teaA=$('supportTea');
+if(teaA){teaA.setAttribute('href','#');teaA.removeAttribute('target');
+  teaA.addEventListener('click',function(e){e.preventDefault();openTea();});}
+
+/* ---------- wandering molecule ---------- */
+(function(){var m=$('wanderMol');if(!m)return;function mv(){m.style.transform='translate('+(Math.random()*70-30)+'vw,'+(Math.random()*60-20)+'px)';}setInterval(mv,3200);mv();})();
+})();
+</script>
+</body>
+</html>
